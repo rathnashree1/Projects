@@ -1,0 +1,37 @@
+This lab is intended to familiarize you with the register model backdoor paths and backdoor read/write sequence. 
+
+
+ Creating SV code:
+ ----------------
+
+ reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg 
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv 
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+        reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile
+
+
+-> To clean:
+
+	make clean
+
+-> Refer the file ipxact_example.xml for register backdoor attributes.
+
+-> Register model generation command.
+
+	make gen
+
+-> Refer the generated output file:
+	
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+
+-> Run register model basic reg backdoor sequence with additional debugging messages from working directory
+	
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+

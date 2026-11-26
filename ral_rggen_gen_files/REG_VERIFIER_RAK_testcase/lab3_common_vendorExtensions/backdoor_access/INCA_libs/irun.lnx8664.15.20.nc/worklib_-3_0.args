@@ -1,0 +1,31 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-RUNMODE
+-DEFINE
+CDNS_UVMREG_CONFIG_DATA_DIR=reg_verifier_dir/uvmreg/
+-INCDIR
+../../sv/
+-DEFINE
+OLD_VERSION_CODE_SUPPORT
+-DEFINE
+NUM_REGS=10
+-I_INCDIR
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv
+-UPDATE
+-CDSLIB
+./INCA_libs/irun.lnx8664.15.20.nc/cdsrun.lib
+-HDLVAR
+./INCA_libs/irun.lnx8664.15.20.nc/hdlrun.var
+-work
+worklib
+-UVMNOSINGLESTEP
+-define
+UVM_PLI
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/uvm_pkg.sv
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/cdns_uvm_pkg.sv

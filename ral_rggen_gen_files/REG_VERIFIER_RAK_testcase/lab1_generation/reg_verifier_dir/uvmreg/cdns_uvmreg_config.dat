@@ -1,0 +1,29 @@
+ ** -- Register/Field configuration -- **
+
+
+r ure_cfgure1 3
+destination 14 0 RW 0 5752 1 1 1
+frame_kind 2 14 RW 0 1 1 1 1
+rsvd 16 16 RW 0 4660 1 1 1
+
+r ure_cfgure2 3
+destination 14 0 RW 0 5752 1 1 1
+frame_kind 2 14 RW 0 1 1 1 1
+rsvd 16 16 RW 0 4660 1 1 1
+
+r ure_cfgure3 3
+destination 14 0 RW 0 5752 1 1 1
+frame_kind 2 14 RW 0 1 1 1 1
+rsvd 16 16 RW 0 4660 1 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b APB_SUBSYTEM_regs.rfile0 3 0 0 1024 1 1 1
+ureg0_type ure_cfgure1 ureg0 1 4 RW 0 1 8
+T_ureg1_4 ure_cfgure2 ureg1 2 4 RW 0 1 8
+ureg0_type ure_cfgure3 ureg2 64 4 RW 0 1 8
+

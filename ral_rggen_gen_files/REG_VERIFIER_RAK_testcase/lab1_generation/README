@@ -1,0 +1,35 @@
+This lab is intended to familiarize you with the register model generation through reg_verifier.
+
+-> To clean:
+
+	make clean
+
+-> Run register model generation command:
+
+	make gen
+
+ Creating SV code:
+ ----------------
+
+ reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg -quicktest 
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv 
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+        reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile
+
+-> Refer the register model generated files inside generated directory:
+
+	reg_verifier_dir/uvmreg/
+
+-> Sanity check:
+	
+	make test
+
+	or
+	
+	cd reg_verifier_dir/uvmreg/ && make
+

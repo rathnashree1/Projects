@@ -1,0 +1,2 @@
+DEFAULT -rwc
+PATH tb_top.dut[0].myreg +rw

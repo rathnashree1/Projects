@@ -1,0 +1,251 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Sep 01, 2023 at 18:32:00 IST
+irun
+	-uvmhome default
+	+uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file
+	./cdns_uvmreg_utils_pkg.sv
+	./cdns_uvmreg_rdb.sv
+	./quicktest.sv
+	-log irun_gen_access.log
+	+UVM_TESTNAME=access_test
+
+   User defined plus("+") options:
+	+uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file
+
+Recompiling... reason: file './quicktest.sv' is newer than expected.
+	expected: Thu Aug 31 19:37:07 2023
+	actual:   Fri Sep  1 18:31:56 2023
+Compiling UVM packages (uvm_pkg.sv cdns_uvm_pkg.sv) using uvmhome location /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d
+file: ./quicktest.sv
+package uvc_pkg;
+              |
+ncvlog: *W,TSNSPK (./quicktest.sv,5|14): `timescale is not specified for the package.  The default timescale of 1ns/1ns will be assumed for this package.
+			model.set_coverage(UVM_CVR_ALL);
+			                 |
+ncvlog: *W,FUNTSK (./quicktest.sv,131|20): function called as a task without void'().
+	package worklib.quicktest:sv
+		errors: 0, warnings: 1
+	module worklib.test:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		uvm_pkg
+		cdns_uvmapi
+		cdns_assert2uvm_pkg
+		cdns_uvm_pkg
+		uvc_pkg
+		cdns_uvmreg_utils_pkg
+		my_pkg
+		uvm_nowarn_from_cmdline
+		cdns_uvm_addons
+		quicktest
+		test
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.cdns_assert2uvm_pkg:sv <0x4392a64a>
+			streams:   3, words:  2548
+		worklib.cdns_uvm_addons:sv <0x02a9b702>
+			streams:   0, words:     0
+		worklib.cdns_uvm_addons:sv <0x3184f465>
+			streams: 348, words: 778349
+		worklib.cdns_uvm_pkg:sv <0x11ed8a7e>
+			streams:  10, words:  9516
+		worklib.cdns_uvm_pkg:sv <0x1d5f17d6>
+			streams: 136, words: 292394
+		worklib.cdns_uvm_pkg:sv <0x583c48eb>
+			streams:   9, words:  6355
+		worklib.cdns_uvm_pkg:sv <0x7aa4d120>
+			streams:  28, words: 46165
+		worklib.cdns_uvmapi:svp <0x1b4abfdc>
+			streams:  27, words: 36865
+		worklib.cdns_uvmreg_utils_pkg:sv <0x12b44096>
+			streams:   6, words: 19451
+		worklib.cdns_uvmreg_utils_pkg:sv <0x25723ad6>
+			streams:  27, words: 89907
+		worklib.cdns_uvmreg_utils_pkg:sv <0x434aad1e>
+			streams:   7, words:  3611
+		worklib.my_pkg:sv <0x3a6fbc00>
+			streams:  71, words: 77182
+		worklib.quicktest:sv <0x7db3ab2f>
+			streams:   0, words:     0
+		worklib.test:sv <0x7bbb5547>
+			streams:   1, words:   344
+		worklib.uvc_pkg:sv <0x3b5dafc3>
+			streams:   0, words:     0
+		worklib.uvm_nowarn_from_cmdline:sv <0x0e114176>
+			streams:   9, words:  8612
+		worklib.uvm_pkg:sv <0x0127bcc0>
+			streams:  25, words: 35155
+		worklib.uvm_pkg:sv <0x06c016eb>
+			streams:  17, words: 17683
+		worklib.uvm_pkg:sv <0x0940fae4>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x0c691b3e>
+			streams:  27, words: 42964
+		worklib.uvm_pkg:sv <0x11f3f71e>
+			streams:  28, words: 51260
+		worklib.uvm_pkg:sv <0x1700993a>
+			streams:  23, words: 31422
+		worklib.uvm_pkg:sv <0x19fadcaa>
+			streams:  25, words: 69136
+		worklib.uvm_pkg:sv <0x1d7ed484>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x1e5818b8>
+			streams:   7, words:  2385
+		worklib.uvm_pkg:sv <0x21c9913b>
+			streams:  16, words: 26000
+		worklib.uvm_pkg:sv <0x224cad4f>
+			streams:  24, words: 27706
+		worklib.uvm_pkg:sv <0x24b301a5>
+			streams:   8, words:  8256
+		worklib.uvm_pkg:sv <0x2aa6fa94>
+			streams:  28, words: 69210
+		worklib.uvm_pkg:sv <0x2b970776>
+			streams:  26, words: 41491
+		worklib.uvm_pkg:sv <0x2e753580>
+			streams: 4789, words: 10624955
+		worklib.uvm_pkg:sv <0x2ff60fe0>
+			streams:   8, words:  8701
+		worklib.uvm_pkg:sv <0x301e3fd7>
+			streams:  26, words: 58576
+		worklib.uvm_pkg:sv <0x3a7328ca>
+			streams:   7, words:  1863
+		worklib.uvm_pkg:sv <0x3e2fec60>
+			streams:  25, words: 34372
+		worklib.uvm_pkg:sv <0x3e55bca2>
+			streams:  25, words: 71018
+		worklib.uvm_pkg:sv <0x408594a9>
+			streams:  94, words: 182894
+		worklib.uvm_pkg:sv <0x44bf2d65>
+			streams:   7, words:  7615
+		worklib.uvm_pkg:sv <0x49adab30>
+			streams: 401, words: 603079
+		worklib.uvm_pkg:sv <0x4a7279b2>
+			streams:  29, words: 121432
+		worklib.uvm_pkg:sv <0x4e4aa0eb>
+			streams:  27, words: 46121
+		worklib.uvm_pkg:sv <0x581f2e7d>
+			streams:  27, words: 55559
+		worklib.uvm_pkg:sv <0x58aff693>
+			streams:  28, words: 36531
+		worklib.uvm_pkg:sv <0x5b537720>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x5dd7e2be>
+			streams:  27, words: 34003
+		worklib.uvm_pkg:sv <0x5df7f613>
+			streams:   9, words:  3363
+		worklib.uvm_pkg:sv <0x625ff57d>
+			streams:  25, words: 64591
+		worklib.uvm_pkg:sv <0x66e57a3a>
+			streams:  26, words: 40208
+		worklib.uvm_pkg:sv <0x6887d965>
+			streams:  27, words: 48386
+		worklib.uvm_pkg:sv <0x69ce750a>
+			streams:  25, words: 37683
+		worklib.uvm_pkg:sv <0x6a5a1767>
+			streams:  25, words: 62223
+		worklib.uvm_pkg:sv <0x6ac1e5f7>
+			streams:  27, words: 45223
+		worklib.uvm_pkg:sv <0x6d83d20c>
+			streams:  24, words: 32657
+		worklib.uvm_pkg:sv <0x6f26104f>
+			streams:  25, words: 63042
+		worklib.uvm_pkg:sv <0x6fd3cf18>
+			streams:  22, words: 68550
+		worklib.uvm_pkg:sv <0x6fe8824e>
+			streams:   9, words:  5923
+		worklib.uvm_pkg:sv <0x71b08e25>
+			streams:  26, words: 42325
+		worklib.uvm_pkg:sv <0x72b84e47>
+			streams:  25, words: 66953
+		worklib.uvm_pkg:sv <0x72b8bae8>
+			streams:   7, words:  1863
+		worklib.uvm_pkg:sv <0x7958fc7e>
+			streams:  26, words: 45092
+		worklib.uvm_pkg:sv <0x79d615da>
+			streams:  26, words: 35740
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                       1       1
+		Verilog packages:             10      10
+		Registers:                 15470   10661
+		Named events:                  4      12
+		Initial blocks:              319     165
+		Parallel blocks:              26      27
+		Assertions:                    5       6
+		Covergroup Instances:          0       4
+		SV Class declarations:       213     328
+		SV Class specializations:    422     422
+	Writing initial simulation snapshot: worklib.test:sv
+Loading snapshot worklib.test:sv .................... Done
+SVSEED default: 1
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> source /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+ncsim> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (15.20-s051)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test access_test...
+UVM_INFO @ 0: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file
+include_coverage not located
+  did you mean model.rfile0?
+include_coverage not located
+  did you mean model.rfile0?
+topblock=model
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/./reg/uvm_reg_generate_access_file_seq.sv(33) @ 0: reporter@@access_seq [RegMem] generating IUS access file "access_file"
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh(72) @ 0: reporter@@access_seq [uvm_reg_mem_hdl_paths_seq] checking HDL paths for all registers/memories in model
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh(100) @ 0: reporter@@access_seq [uvm_reg_mem_hdl_paths_seq] Validating HDL paths in model for default design abstraction
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh(100) @ 0: reporter@@access_seq [uvm_reg_mem_hdl_paths_seq] Validating HDL paths in model.rfile0 for default design abstraction
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh(81) @ 0: reporter@@access_seq [uvm_reg_mem_hdl_paths_seq] HDL path validation completed 
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/./reg/uvm_reg_generate_access_file_seq.sv(42) @ 0: reporter@@access_seq [RegMem] pass the generated file to irun via "-afile access_file"
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    9
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[RegMem]     2
+[TEST_DONE]     1
+[UVM_CMDLINE_PROC]     1
+[uvm_reg_mem_hdl_paths_seq]     4
+Simulation complete via $finish(1) at time 0 FS + 179
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s051: Exiting on Sep 01, 2023 at 18:32:07 IST  (total: 00:00:07)

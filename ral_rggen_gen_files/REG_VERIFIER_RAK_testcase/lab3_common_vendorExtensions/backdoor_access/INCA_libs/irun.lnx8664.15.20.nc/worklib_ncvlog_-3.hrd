@@ -1,0 +1,18 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-DEFINE
+CDNS_UVMREG_CONFIG_DATA_DIR=reg_verifier_dir/uvmreg/
+-INCDIR
+../../sv/
+-DEFINE
+OLD_VERSION_CODE_SUPPORT
+-DEFINE
+NUM_REGS=10
+-I_INCDIR
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv

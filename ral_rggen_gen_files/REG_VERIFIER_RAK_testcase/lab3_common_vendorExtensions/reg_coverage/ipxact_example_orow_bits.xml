@@ -1,0 +1,163 @@
+<?xml version="1.0"?>
+<spirit:component xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009"
+				xmlns:cadence="http://www.cadence.com/SPIRIT/1685-2009/vendorExtensions"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://www.cadence.com/SPIRIT/1685-2009/vendorExtensions http://www.cadence.com/SPIRIT/1685-2009/vendorExtensions/cadenceSpiritVendorExtensions.xsd http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009 http://www.accellera.org/images/xmlschema/spirit/1685-2009/index.xsd"><!--http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009/index.xsd"-->
+  <spirit:vendor>spiritconsortium.org</spirit:vendor>
+  <spirit:library>uvm_reg_ex</spirit:library>
+  <spirit:name>APB_SUBSYTEM_regs</spirit:name>
+  <spirit:version>1.4</spirit:version>
+  <spirit:memoryMaps>
+    <spirit:memoryMap>
+      <spirit:name>mmap0</spirit:name>
+      <spirit:addressBlock>
+        <spirit:name>rfile0</spirit:name>
+        <spirit:baseAddress>0x0</spirit:baseAddress>
+        <spirit:typeIdentifier>rfile0_class_type</spirit:typeIdentifier>
+        <spirit:range>40</spirit:range>
+        <spirit:width>32</spirit:width>
+        <spirit:register>
+          <spirit:name>ureg0</spirit:name>
+          <spirit:addressOffset>0</spirit:addressOffset>
+          <spirit:typeIdentifier>ureg0_type</spirit:typeIdentifier> 
+          <spirit:size>32</spirit:size>
+          <spirit:reset>
+            <spirit:value>0x12345678</spirit:value>
+            <spirit:mask>0xffffffff</spirit:mask>
+          </spirit:reset>
+          <spirit:field>
+            <spirit:name>destination</spirit:name>
+            <spirit:bitOffset>0</spirit:bitOffset>
+            <spirit:bitWidth>14</spirit:bitWidth>
+          <spirit:vendorExtensions>
+			<cadence:extensions>
+				<cadence:collectCoverage cadence:accessMode="READ" cadence:mode="BIT_FIELDS"/>
+			</cadence:extensions>
+          </spirit:vendorExtensions>
+             </spirit:field>
+          <spirit:field>
+            <spirit:name>frame_kind</spirit:name>
+            <spirit:bitOffset>14</spirit:bitOffset>
+            <spirit:typeIdentifier>framek</spirit:typeIdentifier>
+            <spirit:bitWidth>2</spirit:bitWidth>
+			<spirit:enumeratedValues>
+				<spirit:enumeratedValue>
+					<spirit:name>k0</spirit:name>
+					<spirit:description>0</spirit:description>
+					<spirit:value>0</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k1</spirit:name>
+					<spirit:description>1</spirit:description>
+					<spirit:value>1</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k2</spirit:name>
+					<spirit:description>2</spirit:description>
+					<spirit:value>2</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k3</spirit:name>
+					<spirit:description>3</spirit:description>
+					<spirit:value>3</spirit:value>
+				</spirit:enumeratedValue>
+			</spirit:enumeratedValues>          
+          <spirit:vendorExtensions>
+			<cadence:extensions>
+				<cadence:collectCoverage cadence:accessMode="WRITE" cadence:mode="BIT_FIELDS"/>
+			</cadence:extensions>
+          </spirit:vendorExtensions>
+		</spirit:field>
+          <spirit:field>
+            <spirit:name>rsvd</spirit:name>
+            <spirit:bitOffset>16</spirit:bitOffset>
+            <spirit:bitWidth>16</spirit:bitWidth>
+          <spirit:vendorExtensions>
+			<cadence:extensions>
+				<cadence:collectCoverage cadence:mode="NOTHING"/>
+			</cadence:extensions>
+          </spirit:vendorExtensions>
+          </spirit:field>
+          <spirit:vendorExtensions>
+			<cadence:extensions>
+				<cadence:resetValue cadence:cause="SOFT">
+                    <cadence:value>0xFFFF</cadence:value>
+                </cadence:resetValue>
+				<cadence:collectCoverage cadence:mode="BIT_FIELDS"/>
+				<cadence:hdlAccess cadence:path="myreg[0]"/>
+				<cadence:attribute cadence:name="NO_REG_ACCESS_TEST" cadence:type="bit">1</cadence:attribute>
+				<cadence:attribute cadence:name="NO_RAND_RD_WR" cadence:type="bit">1</cadence:attribute>
+				<cadence:rawCode cadence:domain="UVMREG" cadence:description="Constraint on frame_kind fld">c1 { frame_kind.value inside {k3}; }</cadence:rawCode>
+			</cadence:extensions>
+          </spirit:vendorExtensions>
+        </spirit:register>
+         <spirit:register>
+          <spirit:name>ureg1</spirit:name>
+          <spirit:addressOffset>0x4</spirit:addressOffset>
+          <spirit:size>32</spirit:size>
+          <spirit:reset>
+            <spirit:value>0x12345678</spirit:value>
+            <spirit:mask>0xffffffff</spirit:mask>
+          </spirit:reset>
+          <spirit:field>
+            <spirit:name>destination</spirit:name>
+            <spirit:bitOffset>0</spirit:bitOffset>
+            <spirit:bitWidth>14</spirit:bitWidth>
+          </spirit:field>
+          <spirit:field>
+            <spirit:name>frame_kind</spirit:name>
+            <spirit:bitOffset>14</spirit:bitOffset>
+            <spirit:typeIdentifier>framek</spirit:typeIdentifier>
+            <spirit:bitWidth>2</spirit:bitWidth>
+			<spirit:enumeratedValues>
+				<spirit:enumeratedValue>
+					<spirit:name>k0</spirit:name>
+					<spirit:description>0</spirit:description>
+					<spirit:value>0</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k1</spirit:name>
+					<spirit:description>1</spirit:description>
+					<spirit:value>1</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k2</spirit:name>
+					<spirit:description>2</spirit:description>
+					<spirit:value>2</spirit:value>
+				</spirit:enumeratedValue>
+				<spirit:enumeratedValue>
+					<spirit:name>k3</spirit:name>
+					<spirit:description>3</spirit:description>
+					<spirit:value>3</spirit:value>
+				</spirit:enumeratedValue>
+			</spirit:enumeratedValues>            
+          </spirit:field>
+          <spirit:field>
+            <spirit:name>rsvd</spirit:name>
+            <spirit:bitOffset>16</spirit:bitOffset>
+            <spirit:bitWidth>16</spirit:bitWidth>
+          </spirit:field>
+          <spirit:vendorExtensions>
+				<cadence:extensions>
+					<cadence:hdlAccess cadence:path="myreg[1]"/>
+				<cadence:attribute cadence:name="NO_REG_ACCESS_TEST" cadence:type="bit">1</cadence:attribute>
+				<cadence:rawCode cadence:domain="UVMREG" cadence:description="Constraint on frame_kind fld">c2 { destination.value == 'h1FFF;
+                  rsvd.value > destination.value;}</cadence:rawCode>
+			</cadence:extensions>
+          </spirit:vendorExtensions>
+        </spirit:register>
+                                   <spirit:vendorExtensions>
+			<cadence:extensions>
+				<cadence:hdlAccess cadence:path="dut[0]"/>
+			</cadence:extensions>
+        </spirit:vendorExtensions>
+      </spirit:addressBlock>
+            <spirit:addressUnitBits>8</spirit:addressUnitBits>
+    </spirit:memoryMap>
+  </spirit:memoryMaps>
+  <spirit:vendorExtensions>
+  	<cadence:extensions>
+		<cadence:hdlAccess cadence:path="tb_top"/>
+	</cadence:extensions>
+  </spirit:vendorExtensions>
+</spirit:component>

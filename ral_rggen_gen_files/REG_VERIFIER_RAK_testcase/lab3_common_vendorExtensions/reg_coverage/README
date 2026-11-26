@@ -1,0 +1,57 @@
+This lab is intended to familiarize you with the UVM_REG coverage model and its various flavors.
+
+ Creating SV code:
+ ----------------
+
+ reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg 
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv 
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+        reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile 	
+
+-> To clean:
+	make clean
+
+-> Register model generation command.
+	make gen_default_cov
+
+-> To Run the test with coverage enable:
+
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+-> To do coverage analysis, use IMC:
+	make analysis
+
+
+different configuration:
+
+-> covergroup for only regster fields ureg0 is having only read field covergroup
+	make gen_rfields_cov
+
+-> covergroup for only regster fields ureg0 is having only write field covergroup
+	make gen_wfields_cov
+ 
+-> covergroup for only regster fields ureg0 is having bit level covergroup
+	make gen_rwbits_cov
+
+-> covergroup for only regster fields ureg0 is having read bit level covergroup
+	make gen_rbits_cov
+
+-> covergroup for only regster fields ureg0 is having one read and one write bit level covergroup
+	make gen_orow_bits_cov
+
+-> covergroup for only regster with address space coverage 
+	make gen_addrs_cov
+
+-> To Run the test with coverage enable:
+
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+
+

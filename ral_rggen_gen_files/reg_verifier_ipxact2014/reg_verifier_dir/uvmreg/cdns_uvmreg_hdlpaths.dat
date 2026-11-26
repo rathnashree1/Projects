@@ -1,0 +1,10 @@
+ 
+r mmap0_rfile0.ureg0 myreg[0] 0 RTL 0 32
+r mmap0_rfile0.ureg1 myreg[1] 0 RTL 0 32
+r mmap0_rfile0.ureg2 myreg[2] 0 RTL 0 32
+r mmap0_rfile0.ureg3 myreg[3] 0 RTL 0 32
+r mmap0_rfile0.ureg4 myreg[4] 0 RTL 0 32
+m mmap0_mem mem 0 RTL 0 1
+b mmap0_rfile0 dut[0] 0 RTL 0 0
+
+

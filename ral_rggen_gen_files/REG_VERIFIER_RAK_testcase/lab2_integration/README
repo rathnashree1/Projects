@@ -1,0 +1,41 @@
+This lab is intended to familiarize you with the register model integration in UVM environment and run the basic register sequence.
+
+
+ Creating SV code:
+ ----------------
+
+
+	reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg -quicktest
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv \
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+	reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile
+	
+-> To clean:
+
+	make clean
+
+-> Refer the files for integration steps 
+
+	../sv/reg_adapter.sv
+	../sv/test_class.sv
+
+
+-> Run register model generation command:
+
+	make gen
+
+-> Refer the register model generated files inside generated directory:
+
+	reg_verifier_dir/uvmreg/
+
+-> Run register model basic sequence from "lab2_integration" directory
+
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+

@@ -1,0 +1,13 @@
+s1(31Aug2023:16:25:53):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s2(31Aug2023:16:26:03):  irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test 
+s3(31Aug2023:17:20:51):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s4(31Aug2023:17:20:55):  irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test 
+s5(31Aug2023:17:23:35):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s6(31Aug2023:17:29:45):  irun -uvmhome default 
+s7(01Sep2023:12:42:09):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s8(01Sep2023:12:44:09):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s9(01Sep2023:12:44:16):  irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test 
+s10(01Sep2023:12:44:52):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s11(01Sep2023:12:44:56):  irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test 
+s12(01Sep2023:12:45:52):  irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test 
+s13(01Sep2023:12:45:56):  irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test 

@@ -1,0 +1,30 @@
+This lab is intended to familiarize you with the basic IPXACT 2014 example for reg_verifier. 
+
+ Creating SV code:
+ ----------------
+
+ reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg -quicktest 
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv 
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+        reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile
+
+
+
+Refer ipxact_example.xml  file for IPXACT2014 syntax and also for accessHandle
+attribute for backdoor paths.
+ 
+
+-> To generate register model with ipxact 2014
+		- make gen
+
+-> To run the basic register sequence:
+
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+

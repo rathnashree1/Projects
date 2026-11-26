@@ -1,0 +1,6 @@
+ 
+r rfile0.ureg0 myreg[0] 0 RTL 
+r rfile0.ureg1 myreg[1] 0 RTL 
+r rfile0.ureg2 myreg[0] 0 RTL 
+b rfile0 dut[0] 0 RTL 
+

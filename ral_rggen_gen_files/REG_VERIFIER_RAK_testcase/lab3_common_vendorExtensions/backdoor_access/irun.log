@@ -1,0 +1,378 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Aug 28, 2023 at 15:09:32 IST
+irun
+	-clean
+	-uvmhome CDNS-1.1d
+	reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv
+	reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv
+	+define+CDNS_UVMREG_CONFIG_DATA_DIR=reg_verifier_dir/uvmreg/
+	../../sv/uvc_pkg.sv
+	../../sv/tb_top.sv
+	test.sv
+	-incdir ../../sv/
+	+access+rw
+	-define OLD_VERSION_CODE_SUPPORT
+	+uvm_set_verbosity=*,_ALL_,UVM_DEBUG,run
+	+define+NUM_REGS=10
+	+UVM_RECORDING=1
+
+   User defined plus("+") options:
+	+uvm_set_verbosity=*,_ALL_,UVM_DEBUG,run
+	+UVM_RECORDING=1
+
+irun: *N,CLEAN: Removing existing directory ./INCA_libs.
+Compiling UVM packages (uvm_pkg.sv cdns_uvm_pkg.sv) using uvmhome location /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d
+file: reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv
+	package worklib.cdns_uvmreg_utils_pkg:sv
+		errors: 0, warnings: 0
+file: reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv
+	package worklib.my_pkg:sv
+		errors: 0, warnings: 0
+file: ../../sv/uvc_pkg.sv
+package uvc_pkg;
+              |
+ncvlog: *W,TSNSPK (../../sv/uvc_pkg.sv,24|14): `timescale is not specified for the package.  The default timescale of 1ns/1ns will be assumed for this package.
+	package worklib.uvc_pkg:sv
+		errors: 0, warnings: 1
+	interface worklib.uvc_intf:sv
+		errors: 0, warnings: 0
+	module worklib.dut:sv
+		errors: 0, warnings: 0
+file: ../../sv/tb_top.sv
+	module worklib.tb_top:sv
+		errors: 0, warnings: 0
+file: test.sv
+	model.set_coverage(UVM_CVR_ALL); //include all coverages 
+	                 |
+ncvlog: *W,FUNTSK (../../sv//test_class.sv,32|18): function called as a task without void'().
+	module worklib.test_top:sv
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		uvm_pkg
+		cdns_uvmapi
+		cdns_assert2uvm_pkg
+		cdns_uvm_pkg
+		uvc_pkg
+		cdns_uvmreg_utils_pkg
+		my_pkg
+		tb_top
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.cdns_assert2uvm_pkg:sv <0x4e63f63e>
+			streams:   3, words:  2639
+		worklib.cdns_uvm_pkg:sv <0x260a1344>
+			streams:  10, words:  9567
+		worklib.cdns_uvm_pkg:sv <0x3b1a23f5>
+			streams:  28, words: 46637
+		worklib.cdns_uvm_pkg:sv <0x4f9b711f>
+			streams: 136, words: 297517
+		worklib.cdns_uvm_pkg:sv <0x722cde72>
+			streams:   9, words:  6436
+		worklib.cdns_uvmapi:svp <0x09298513>
+			streams:  27, words: 38295
+		worklib.cdns_uvmreg_utils_pkg:sv <0x07148af8>
+			streams:   7, words:  3662
+		worklib.cdns_uvmreg_utils_pkg:sv <0x76309cde>
+			streams:  27, words: 91289
+		worklib.cdns_uvmreg_utils_pkg:sv <0x787ac88f>
+			streams:   6, words: 19501
+		worklib.dut:sv <0x4db15ce3>
+			streams:   3, words:  3079
+		worklib.my_pkg:sv <0x7dc810ba>
+			streams:  59, words: 70295
+		worklib.tb_top:sv <0x01ba5751>
+			streams:   3, words:  1633
+		worklib.test_top:sv <0x2e1ba726>
+			streams:  10, words:  7696
+		worklib.uvc_intf:sv <0x7fa3f7b2>
+			streams:   1, words:   611
+		worklib.uvc_pkg:sv <0x5bd173e6>
+			streams:   0, words:     0
+		worklib.uvm_pkg:sv <0x00596a6e>
+			streams:  56, words: 153366
+		worklib.uvm_pkg:sv <0x068d3e63>
+			streams:   9, words:  5977
+		worklib.uvm_pkg:sv <0x0f588a14>
+			streams:  26, words: 40358
+		worklib.uvm_pkg:sv <0x149ecd11>
+			streams:  25, words: 69451
+		worklib.uvm_pkg:sv <0x16e53f92>
+			streams: 123, words: 187373
+		worklib.uvm_pkg:sv <0x1eb377dd>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x216fb542>
+			streams:   8, words:  9053
+		worklib.uvm_pkg:sv <0x26012cdf>
+			streams:  27, words: 48536
+		worklib.uvm_pkg:sv <0x278a0931>
+			streams:  24, words: 49885
+		worklib.uvm_pkg:sv <0x2ce3b510>
+			streams:  25, words: 62303
+		worklib.uvm_pkg:sv <0x2e1f741e>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x30f08332>
+			streams:  25, words: 35716
+		worklib.uvm_pkg:sv <0x31a46bae>
+			streams:   9, words:  3363
+		worklib.uvm_pkg:sv <0x385e083f>
+			streams:  22, words: 68993
+		worklib.uvm_pkg:sv <0x40db90a3>
+			streams:   7, words:  7967
+		worklib.uvm_pkg:sv <0x4130d916>
+			streams:  26, words: 42905
+		worklib.uvm_pkg:sv <0x4160e470>
+			streams:  27, words: 45373
+		worklib.uvm_pkg:sv <0x419636c1>
+			streams:  25, words: 34560
+		worklib.uvm_pkg:sv <0x422f5012>
+			streams:   7, words:  3230
+		worklib.uvm_pkg:sv <0x43c8c820>
+			streams:  25, words: 64671
+		worklib.uvm_pkg:sv <0x481c10cf>
+			streams:   7, words:  1863
+		worklib.uvm_pkg:sv <0x48c649d1>
+			streams:  17, words: 18882
+		worklib.uvm_pkg:sv <0x4b186ba6>
+			streams:  26, words: 33604
+		worklib.uvm_pkg:sv <0x54380a49>
+			streams:  27, words: 55779
+		worklib.uvm_pkg:sv <0x5ecbc995>
+			streams:  27, words: 34211
+		worklib.uvm_pkg:sv <0x60c17583>
+			streams:  16, words: 26899
+		worklib.uvm_pkg:sv <0x676b1965>
+			streams: 310, words: 498810
+		worklib.uvm_pkg:sv <0x676b5f4a>
+			streams:  28, words: 36794
+		worklib.uvm_pkg:sv <0x6d16c15a>
+			streams:  23, words: 31599
+		worklib.uvm_pkg:sv <0x70a249e5>
+			streams:  26, words: 58656
+		worklib.uvm_pkg:sv <0x71d85d93>
+			streams:   8, words:  8608
+		worklib.uvm_pkg:sv <0x74b640fb>
+			streams:  25, words: 63122
+		worklib.uvm_pkg:sv <0x7608e01e>
+			streams:   7, words:  1863
+		worklib.uvm_pkg:sv <0x76af7cc6>
+			streams:  27, words: 43114
+		worklib.uvm_pkg:sv <0x773ed4ae>
+			streams: 4789, words: 10794377
+		worklib.uvm_pkg:sv <0x785834b8>
+			streams:   7, words:  2385
+		worklib.uvm_pkg:sv <0x786d8e38>
+			streams:  29, words: 121833
+		worklib.uvm_pkg:sv <0x78bbdcf7>
+			streams:  25, words: 67033
+		worklib.uvm_pkg:sv <0x7bd53d8e>
+			streams:  25, words: 71098
+		worklib.uvm_pkg:sv <0x7c481929>
+			streams:  27, words: 46271
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                       3       3
+		Interfaces:                    1       1
+		Verilog packages:              7       7
+		Registers:                 14148   10421
+		Scalar wires:                  2       -
+		Named events:                  5      13
+		Always blocks:                 1       1
+		Initial blocks:              297     163
+		Parallel blocks:              26      27
+		Pseudo assignments:            2       2
+		Assertions:                    4       4
+		SV Class declarations:       207     321
+		SV Class specializations:    390     390
+	Writing initial simulation snapshot: worklib.tb_top:sv
+Loading snapshot worklib.tb_top:sv .................... Done
+SVSEED default: 1
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> source /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+ncsim> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (15.20-s051)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test test...
+-------------------------------------------------------------------------------------------------------------------
+Name               Type                 Size  Value                                                                
+-------------------------------------------------------------------------------------------------------------------
+model              APB_SUBSYTEM_regs_t  -     @2850                                                                
+  rfile0           rfile0_class_type    -     @2874                                                                
+    ureg0          ureg0_type           -     @2909                                                                
+      destination  uvm_reg_field        ...    RW ureg0[13:0]=14'h1678                                             
+      frame_kind   uvm_reg_field        ...    RW ureg0[15:14]=2'h1                                                
+      rsvd         uvm_reg_field        ...    RW ureg0[31:16]=16'h1234                                            
+    ureg1          T_ureg1_4            -     @2917                                                                
+      destination  uvm_reg_field        ...    RW ureg1[13:0]=14'h1678                                             
+      frame_kind   uvm_reg_field        ...    RW ureg1[15:14]=2'h1                                                
+      rsvd         uvm_reg_field        ...    RW ureg1[31:16]=16'h1234                                            
+    mmap0          uvm_reg_map          0     id=@2863 seqr=uvm_test_top.uenv.seqr offset=0x0 size=0x6 baseaddr=0x0
+      rfile0       uvm_reg_map          0     id=@2898 seqr=uvm_test_top.uenv.seqr offset=0x0 size=0x5 baseaddr=0x0
+-------------------------------------------------------------------------------------------------------------------
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1391) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] Starting default sequence 'test_seq' for phase 'run'
+SDI/Verilog Transaction Recording Facility Version 15.20-s051
+UVM_INFO test.sv(61) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><>
+UVM_INFO test.sv(62) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]   Starting Test Sequence
+UVM_INFO test.sv(63) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]   Number of Registers = 2
+UVM_INFO test.sv(64) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><>
+
+UVM_INFO test.sv(66) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><- PART A -><><><><><><><><><><><>
+UVM_INFO test.sv(67) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]  Backdoor write all registers with directed values
+UVM_INFO test.sv(68) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><><><>
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x0
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2680) @ 0: reporter [RegMem] backdoor_write to tb_top.dut[0].myreg[0]
+UVM_INFO @ 0: reporter [RegModel] Wrote register via DPI backdoor: model.rfile0.ureg0=0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x0
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2680) @ 0: reporter [RegMem] backdoor_write to tb_top.dut[0].myreg[1]
+UVM_INFO @ 0: reporter [RegModel] Wrote register via DPI backdoor: model.rfile0.ureg1=0x7060504
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg0": 'h0000000003020100
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg0] Shadow=0x3020100 DUT=0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x7060504
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg1": 'h0000000007060504
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg1] Shadow=0x7060504 DUT=0x7060504
+ 
+ 
+UVM_INFO test.sv(75) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><- PART B -><><><><><><><><><><><>
+UVM_INFO test.sv(76) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]  Backdoor read all registers
+UVM_INFO test.sv(77) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><><><>
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x3020100
+UVM_INFO @ 0: reporter [RegModel] Read  register via DPI backdoor: model.rfile0.ureg0=3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x7060504
+UVM_INFO @ 0: reporter [RegModel] Read  register via DPI backdoor: model.rfile0.ureg1=7060504
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg0": 'h0000000003020100
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg0] Shadow=0x3020100 DUT=0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x7060504
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg1": 'h0000000007060504
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg1] Shadow=0x7060504 DUT=0x7060504
+ 
+ 
+UVM_INFO test.sv(82) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><- PART C -><><><><><><><><><><><>
+UVM_INFO test.sv(83) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]  Randomize full block. Backdoor update block
+UVM_INFO test.sv(84) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><><><>
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x3020100
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2680) @ 0: reporter [RegMem] backdoor_write to tb_top.dut[0].myreg[0]
+UVM_INFO @ 0: reporter [RegModel] Wrote register via DPI backdoor: model.rfile0.ureg0=0x645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x7060504
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2680) @ 0: reporter [RegMem] backdoor_write to tb_top.dut[0].myreg[1]
+UVM_INFO @ 0: reporter [RegModel] Wrote register via DPI backdoor: model.rfile0.ureg1=0xd2ac4ab2
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg0": 'h000000000645a9ab
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg0] Shadow=0x645a9ab DUT=0x645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0xd2ac4ab2
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg1": 'h00000000d2ac4ab2
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg1] Shadow=0xd2ac4ab2 DUT=0xd2ac4ab2
+ 
+ 
+UVM_INFO test.sv(91) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><- PART D -><><><><><><><><><><><>
+UVM_INFO test.sv(92) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ]  Backdoor mirror block. Expect no error
+UVM_INFO test.sv(93) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><><><>
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x645a9ab
+UVM_INFO @ 0: reporter [RegModel] Read  register via DPI backdoor: model.rfile0.ureg0=645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0xd2ac4ab2
+UVM_INFO @ 0: reporter [RegModel] Read  register via DPI backdoor: model.rfile0.ureg1=d2ac4ab2
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[0]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0x645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg0": 'h000000000645a9ab
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg0] Shadow=0x645a9ab DUT=0x645a9ab
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2717) @ 0: reporter [RegMem] backdoor_read from %s tb_top.dut[0].myreg[1]
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2749) @ 0: reporter [RegMem] returned backdoor value 0xd2ac4ab2
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/reg/uvm_reg.svh(2863) @ 0: reporter [RegModel] Peeked register "model.rfile0.ureg1": 'h00000000d2ac4ab2
+UVM_INFO test.sv(114) @ 0: uvm_test_top.uenv.seqr@@test_seq [TEST_SEQ] Registers matched. [ureg1] Shadow=0xd2ac4ab2 DUT=0xd2ac4ab2
+ 
+ 
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1245) @ 0: reporter [TEST_DONE] All end-of-test objections have been dropped. Calling stop tasks
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'pre_reset'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_reset' (id=1797) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'reset'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.reset' (id=1856) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'post_reset'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_reset' (id=1915) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'pre_configure'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_configure' (id=1974) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'configure'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.configure' (id=2033) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'post_configure'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_configure' (id=2092) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'pre_main'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_main' (id=2151) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'main'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.main' (id=2210) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'post_main'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_main' (id=2269) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'pre_shutdown'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_shutdown' (id=2328) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'shutdown'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.shutdown' (id=2387) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/seq/uvm_sequencer_base.svh(1385) @ 0: uvm_test_top.uenv.seqr [PHASESEQ] No default phase sequence for phase 'post_shutdown'
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'common.run' (id=1406) PHASE READY TO END
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_phase.svh(1227) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_shutdown' (id=2446) PHASE READY TO END
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  105
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PHASESEQ]    13
+[PH_READY_TO_END]    13
+[RNTST]     1
+[RegMem]    36
+[RegModel]    16
+[TEST_DONE]     2
+[TEST_SEQ]    24
+Simulation complete via $finish(1) at time 0 FS + 179
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s051: Exiting on Aug 28, 2023 at 15:09:41 IST  (total: 00:00:09)

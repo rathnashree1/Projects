@@ -1,0 +1,72 @@
+This lab is intended to familiarize you with basic IPXACT features.
+
+-> To clean:
+
+	make clean
+
+-> Run register model generation command:
+
+	make gen
+
+ Creating SV code:
+ ----------------
+
+ reg_verifier  -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg -quicktest 
+ 
+   This will create below files:
+        reg_verifier_dir/uvmreg/cdns_uvmreg_utils_pkg.sv 
+        reg_verifier_dir/uvmreg/cdns_uvmreg_rdb.sv 
+	reg_verifier_dir/uvmreg/cdns_uvmreg_config.dat
+	reg_verifier_dir/uvmreg/cdns_uvmreg_hdlpaths.dat
+        reg_verifier_dir/uvmreg/quicktest.sv
+        reg_verifier_dir/uvmreg/Makefile
+
+
+
+-> Run register model basic sequence
+	
+	make test (for Xcelium version 18.03 and above)
+	make test_old (for Xcelium vers before 18.03 and incisive)
+
+
+
+
+===== About Field access policies: For field level access 3 spirits can be used ============
+
+Access is mandatory while modifiedWriteValue and readAction are optional.
+
+	1) Following xml entry will generate field access W1SRC in urge0
+	Unspecifed in any entry means dont write that spirit in xml file
+	<spirit:field>
+	            <spirit:name>destination</spirit:name>
+	            <spirit:bitOffset>0</spirit:bitOffset>	
+	            <spirit:bitWidth>14</spirit:bitWidth>		      
+	            <spirit:access>read-write</spirit:access>
+	            <spirit:modifiedWriteValue>oneToSet</spirit:modifiedWriteValue>
+		<spirit:readAction>clear</spirit:readAction>
+	</spirit:field>
+
+	2) Following xml entry will generate field access W1C in ureg0 for rsvd field
+	<spirit:field>
+	            <spirit:name>rsvd</spirit:name>
+	            <spirit:bitOffset>16</spirit:bitOffset>
+	            <spirit:bitWidth>16</spirit:bitWidth>
+	            <spirit:access>read-write</spirit:access>
+	            <spirit:modifiedWriteValue>oneToClear</spirit:modifiedWriteValue>
+	</spirit:field>
+
+	3) Following xml entry will generate field access RO in ureg1 for destination field
+	 <spirit:access>read-only</spirit:access>
+
+	4) Following xml entry will generate field access W0C in ureg1 for rsvd field
+	<spirit:field>
+	            <spirit:name>rsvd</spirit:name>
+	            <spirit:bitOffset>16</spirit:bitOffset>
+	            <spirit:bitWidth>16</spirit:bitWidth>
+	            <spirit:access>write-only</spirit:access>
+		<spirit:modifiedWriteValue>clear</spirit:modifiedWriteValue>
+	</spirit:field>
+
+	5) No access policy defined for frame_kind so it will inherit it's register level access i.e. RW
+
+

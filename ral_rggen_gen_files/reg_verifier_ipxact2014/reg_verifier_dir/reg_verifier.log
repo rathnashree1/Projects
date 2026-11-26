@@ -1,0 +1,68 @@
+Activation command: reg_verifier -dut_name APB_SUBSYTEM_regs -top ipxact_example.xml -domain uvmreg -quicktest -cov
+------------------
+Running Glue Version: glue64.nightlys released (KG) build-tag: jenkins-KrazyGlue-266 build-revision: 0fdc3c4890eb tip Runtime: 11.0.10+9 build-host: vlsj-vipsia-fusion system-arch: amd64
+
+Command Line Arguments:
+	--quirks
+	--jar /grid/avs/install/xcelium/2109/21.09.005/tools.lnx86/sia/lib/image/rdve.jar
+	--logfile ./reg_verifier_dir/reg_verifier
+	--execute /tmp/reg_verifier_22861.js
+
+Packaged as 21.08.001-a released 2021-08-13T15:11:37.99169+03:00
+
+Initializing
+
+*** Warning: Replacing function 'post_release_generate_hook' callable by script which was previously registered for package 'tti_bnr'  At tti_bnr_manager.init() 
+
+Initialize time (ms): 403
+
+Package main.init() done.
+
+(----------02 February 2022 10:38:04 PM----------)
+
+Loading script /tmp/reg_verifier_22861.js
+
+HINT /tmp/reg_verifier_22861.js:1 - The argument 'something' is unused
+
+0 errors
+0 warnings
+1 hints
+
+
+Reading XML file ipxact_example.xml
+
+Parsing ipxact_example.xml
+
+Importing ipxact (2014) source ipxact_example.xml
+
+Parsing ipxact_example.xml
+
+Parsing ipxact_example.xml
+
+Checking existence of license: Xcelium_Single_Core at 22:38:09 PM
+
+License Xcelium_Single_Core exists
+
+  Generating cdns_uvmreg_rdb.sv ...
+
+  Generating cdns_uvmreg_config.dat ...
+
+  Generating cdns_uvmreg_hdlpaths.dat ...
+
+  Generating files for quicktest.sv & Makefile ...
+
+  Generating cdns_uvmreg_utils_pkg.sv ...
+
+Code generation complete.
+
+Execution time (ms): 6773
+
+Execution done - exiting.
+
+(----------02 February 2022 10:38:10 PM----------)
+
+kage tti_xml_importer (/lan/workspace_iwb/rdve_reg/testing_main_branch/rdve/src/rdve/tti_xml_importer.js)
+    ?
+
+*** Error: Error invoking the script: Unable to coerce an xml node to a string: java.lang.RuntimeException: Namespace for prefix 'cadence' has not been declared. (javax.xml.transform.TransformerException: java.lang.RuntimeException: Namespace for prefix 'cadence' has not been declared.)
+

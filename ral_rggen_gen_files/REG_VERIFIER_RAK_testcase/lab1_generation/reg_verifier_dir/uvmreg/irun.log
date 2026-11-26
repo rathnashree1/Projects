@@ -1,0 +1,96 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Sep 01, 2023 at 18:32:07 IST
+irun
+	-uvmhome default
+	./cdns_uvmreg_utils_pkg.sv
+	./cdns_uvmreg_rdb.sv
+	./quicktest.sv
+	-vclass_ext
+	+UVM_TESTNAME=qt_test
+Loading snapshot worklib.test:sv .................... Done
+SVSEED default: 1
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> source /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+ncsim> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (15.20-s051)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test qt_test...
+topblock=model
+----------------------------------------------------------------------------------------------------
+Name               Type                 Size  Value                                                 
+----------------------------------------------------------------------------------------------------
+model              APB_SUBSYTEM_regs_t  -     @3673                                                 
+  rfile0           rfile0_class_type    -     @3697                                                 
+    ureg0          ureg0_type           -     @3732                                                 
+      destination  uvm_reg_field        ...    RW ureg0[13:0]=14'h0000                              
+      frame_kind   uvm_reg_field        ...    RW ureg0[15:14]=2'h0                                 
+      rsvd         uvm_reg_field        ...    RW ureg0[31:16]=16'h0000                             
+    ureg1          T_ureg1_4            -     @3746                                                 
+      destination  uvm_reg_field        ...    RW ureg1[13:0]=14'h0000                              
+      frame_kind   uvm_reg_field        ...    RW ureg1[15:14]=2'h0                                 
+      rsvd         uvm_reg_field        ...    RW ureg1[31:16]=16'h0000                             
+    mmap0          uvm_reg_map          0     id=@3686 seqr=HI0.sqr offset=0x0 size=0x6 baseaddr=0x0
+      rfile0       uvm_reg_map          0     id=@3721 seqr=HI0.sqr offset=0x0 size=0x5 baseaddr=0x0
+----------------------------------------------------------------------------------------------------
+UVM_INFO ./quicktest.sv(30) @ 0: HI0.drv [DRV] sending item
+ model.rfile0.ureg0  ====>>  {tb_top.dut[0].myreg[0]@[0 +: 32]}
+
+ model.rfile0.ureg1  ====>>  {tb_top.dut[0].myreg[1]@[0 +: 32]}
+
+data:"'{kind:UVM_WRITE, addr:'h0, data:'he98996d3, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(35) @ 10: HI0.drv [DRV] sending item complete
+UVM_INFO ./quicktest.sv(30) @ 15: HI0.drv [DRV] sending item
+data:"'{kind:UVM_WRITE, addr:'h4, data:'h144ceb28, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(35) @ 25: HI0.drv [DRV] sending item complete
+UVM_INFO ./quicktest.sv(30) @ 30: HI0.drv [DRV] sending item
+data:"'{kind:UVM_READ, addr:'h0, data:'h0, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(35) @ 40: HI0.drv [DRV] sending item complete
+UVM_INFO ./quicktest.sv(30) @ 45: HI0.drv [DRV] sending item
+data:"'{kind:UVM_READ, addr:'h4, data:'h0, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(35) @ 55: HI0.drv [DRV] sending item complete
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 55: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   10
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[DRV]     8
+[RNTST]     1
+[TEST_DONE]     1
+Simulation complete via $finish(1) at time 55 NS + 49
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s051: Exiting on Sep 01, 2023 at 18:32:07 IST  (total: 00:00:00)
