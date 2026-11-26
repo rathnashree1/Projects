@@ -1,0 +1,56 @@
+ ** -- Register/Field configuration -- **
+
+
+r mas_cfgmas1 2
+field_0 1 0 WO 0 0 1 1 1
+rsvd 31 1 WO 0 0 1 1 1
+
+r por_cfgpor2 2
+field_0 3 0 WO 0 0 1 1 1
+rsvd 29 3 WO 0 0 1 1 1
+
+r por_cfgpor3 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor4 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor5 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor6 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor7 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor8 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+r por_cfgpor9 2
+field_0 3 0 RW 0 0 1 1 1
+rsvd 29 3 RW 0 0 1 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b arbitration_TOP.ps_reg_file 9 0 0 0 1 1 1
+T_mask_reg_5 mas_cfgmas1 mask_reg 0 4 WO 0 1 8
+T_port_0_6 por_cfgpor2 port_0 5 4 WO 0 1 8
+T_port_1_7 por_cfgpor3 port_1 6 4 RW 0 1 8
+T_port_2_8 por_cfgpor4 port_2 7 4 RW 0 1 8
+T_port_3_9 por_cfgpor5 port_3 8 4 RW 0 1 8
+T_port_4_10 por_cfgpor6 port_4 9 4 RW 0 1 8
+T_port_5_11 por_cfgpor7 port_5 10 4 RW 0 1 8
+T_port_6_12 por_cfgpor8 port_6 11 4 RW 0 1 8
+T_port_7_13 por_cfgpor9 port_7 12 4 RW 0 1 8
+`

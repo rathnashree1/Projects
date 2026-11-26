@@ -1,0 +1,4 @@
+ 
+r dma_reg_file.INTR intr 0 RTL 
+b dma_reg_file DUT 0 RTL 
+

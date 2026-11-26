@@ -1,0 +1,4 @@
+DEFAULT -rwc
+PATH DUT.csr_top_inst.csr_reg_file_inst.marchid_o +rw
+PATH DUT.csr_top_inst.csr_reg_file_inst.misa_o +rw
+PATH DUT.csr_top_inst.csr_reg_file_inst.mscratch_o +rw

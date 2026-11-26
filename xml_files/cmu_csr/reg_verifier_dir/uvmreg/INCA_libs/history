@@ -1,0 +1,6 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(28Oct2023:16:04:44):( irun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -log irun_gen_access.log +UVM_TESTNAME=access_test )
+s2::(28Oct2023:16:04:52):( irun -uvmhome default ./cdns_uvmreg_utils_pkg.sv ./cdns_uvmreg_rdb.sv ./quicktest.sv -vclass_ext +UVM_TESTNAME=qt_test )

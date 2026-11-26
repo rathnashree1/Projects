@@ -1,0 +1,326 @@
+ ** -- Register/Field configuration -- **
+
+
+r bas_cfgbas1 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas2 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas3 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas4 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas5 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas6 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas7 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas8 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas9 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas10 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas11 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas12 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas13 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas14 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas15 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas16 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas17 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r bas_cfgbas18 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo19 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo20 2
+field 16 0 RO 0 0 0 1 1
+rsvd 16 16 RO 0 0 0 1 1
+
+r clo_cfgclo21 2
+field 16 0 RO 0 0 0 1 1
+rsvd 16 16 RO 0 0 0 1 1
+
+r clo_cfgclo22 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo23 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo24 2
+field 16 0 RO 0 0 0 1 1
+rsvd 16 16 RO 0 0 0 1 1
+
+r clo_cfgclo25 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo26 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo27 2
+field 16 0 RO 0 0 0 1 1
+rsvd 16 16 RO 0 0 0 1 1
+
+r clo_cfgclo28 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo29 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo30 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo31 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo32 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo33 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo34 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo35 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo36 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo37 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo38 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo39 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo40 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo41 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo42 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r clo_cfgclo43 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r con_cfgcon44 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre45 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre46 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre47 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre48 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre49 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre50 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre51 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre52 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre53 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre54 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre55 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre56 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre57 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre58 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre59 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r pre_cfgpre60 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r res_cfgres61 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r sou_cfgsou62 2
+field 16 0 RW 0 0 0 1 1
+rsvd 16 16 RW 0 0 0 1 1
+
+r sou_cfgsou63 2
+field 16 0 RO 0 0 0 1 1
+rsvd 16 16 RO 0 0 0 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b CMU_CSR.Cmu_reg_file 63 0 0 0 1 1 1
+T_base_div_reg_1_6 bas_cfgbas1 base_clock_even_enable_register 248 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas2 base_clock_odd_enable_register 252 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas3 base_div_reg_1 4 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas4 base_div_reg_10 40 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas5 base_div_reg_11 44 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas6 base_div_reg_12 48 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas7 base_div_reg_13 52 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas8 base_div_reg_14 56 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas9 base_div_reg_15 60 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas10 base_div_reg_16 64 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas11 base_div_reg_2 8 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas12 base_div_reg_3 12 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas13 base_div_reg_4 16 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas14 base_div_reg_5 20 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas15 base_div_reg_6 24 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas16 base_div_reg_7 28 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas17 base_div_reg_8 32 4 RW 0 1 8
+T_base_div_reg_1_6 bas_cfgbas18 base_div_reg_9 36 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo19 clock_domain_active_reg 136 4 RW 0 1 8
+T_clock_domain_active_status_reg_7 clo_cfgclo20 clock_domain_active_status_reg 152 4 RO 0 1 8
+T_clock_domain_active_status_reg_7 clo_cfgclo21 clock_domain_cmd_status_reg 164 4 RO 0 1 8
+T_base_div_reg_1_6 clo_cfgclo22 clock_domain_force_wakeup_reg 148 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo23 clock_domain_gate_reg 132 4 RW 0 1 8
+T_clock_domain_active_status_reg_7 clo_cfgclo24 clock_domain_inactive_status_reg 156 4 RO 0 1 8
+T_base_div_reg_1_6 clo_cfgclo25 clock_domain_power_down_reg 140 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo26 clock_domain_power_save_reg 144 4 RW 0 1 8
+T_clock_domain_active_status_reg_7 clo_cfgclo27 clock_domain_power_save_status_reg 160 4 RO 0 1 8
+T_base_div_reg_1_6 clo_cfgclo28 clock_domain_wakeup_delay_1 68 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo29 clock_domain_wakeup_delay_10 104 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo30 clock_domain_wakeup_delay_11 108 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo31 clock_domain_wakeup_delay_12 112 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo32 clock_domain_wakeup_delay_13 116 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo33 clock_domain_wakeup_delay_14 120 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo34 clock_domain_wakeup_delay_15 124 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo35 clock_domain_wakeup_delay_16 128 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo36 clock_domain_wakeup_delay_2 72 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo37 clock_domain_wakeup_delay_3 76 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo38 clock_domain_wakeup_delay_4 80 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo39 clock_domain_wakeup_delay_5 84 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo40 clock_domain_wakeup_delay_6 88 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo41 clock_domain_wakeup_delay_7 92 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo42 clock_domain_wakeup_delay_8 96 4 RW 0 1 8
+T_base_div_reg_1_6 clo_cfgclo43 clock_domain_wakeup_delay_9 100 4 RW 0 1 8
+T_base_div_reg_1_6 con_cfgcon44 config_clock_register 168 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre45 prescaler_register1 172 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre46 prescaler_register10 208 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre47 prescaler_register11 212 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre48 prescaler_register12 216 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre49 prescaler_register13 220 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre50 prescaler_register14 224 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre51 prescaler_register15 228 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre52 prescaler_register16 232 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre53 prescaler_register2 176 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre54 prescaler_register3 180 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre55 prescaler_register4 184 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre56 prescaler_register5 188 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre57 prescaler_register6 192 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre58 prescaler_register7 196 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre59 prescaler_register8 200 4 RW 0 1 8
+T_base_div_reg_1_6 pre_cfgpre60 prescaler_register9 204 4 RW 0 1 8
+T_base_div_reg_1_6 res_cfgres61 reset_gen_reg 236 4 RW 0 1 8
+T_base_div_reg_1_6 sou_cfgsou62 source_clock_active 240 4 RW 0 1 8
+T_clock_domain_active_status_reg_7 sou_cfgsou63 source_clock_active_status 244 4 RO 0 1 8
+

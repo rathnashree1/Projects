@@ -1,0 +1,12 @@
+ 
+r ps_reg_file.mask_reg mask_reg 0 RTL 
+r ps_reg_file.port_0 port_0_priority 0 RTL 
+r ps_reg_file.port_1 port_1_priority 0 RTL 
+r ps_reg_file.port_2 port_2_priority 0 RTL 
+r ps_reg_file.port_3 port_3_priority 0 RTL 
+r ps_reg_file.port_4 port_4_priority 0 RTL 
+r ps_reg_file.port_5 port_5_priority 0 RTL 
+r ps_reg_file.port_6 port_6_priority 0 RTL 
+r ps_reg_file.port_7 port_7_priority 0 RTL 
+b ps_reg_file dut 0 RTL 
+

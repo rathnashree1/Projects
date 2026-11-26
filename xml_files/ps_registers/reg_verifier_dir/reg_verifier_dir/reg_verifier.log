@@ -1,0 +1,40 @@
+Activation command: reg_verifier -top ps_registers.xml -domain uvmreg -dut_name arbitration_TOP -quicktest
+------------------
+Runnning glue.103s released 2016-07-22T09:01:06.067172+00:00 build-tag: jenkins-11_manual_build_glue_release-205
+
+Packaged as 15.20.050-s released 2018-04-22T10:25:54.531601+00:00
+
+Command Line Arguments:
+    -headless
+    -logfile ./reg_verifier_dir/reg_verifier
+    -execute /tmp/reg_verifier_8873.js
+Environment:
+
+
+Initializing
+
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.svn] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.blueprint] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.ttsoma] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.irun_3step] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.arm_sw_build] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.relocate] to script generation flow [top_flow].
+Initialize time (ms): 803
+
+Package main.init() done.
+
+(----------6 October 2023 12:43:03 pm----------)
+
+Loading script /tmp/reg_verifier_8873.js
+
+*** Warning: An existing application process is being replaced
+
+At tti_error.obj_xml_error() [Error]: File ps_registers.xml does not exist
+Aborting due to previous errors
+
+Execution time (ms): 22
+
+Execution done - exiting.
+
+(----------6 October 2023 12:43:03 pm----------)
+

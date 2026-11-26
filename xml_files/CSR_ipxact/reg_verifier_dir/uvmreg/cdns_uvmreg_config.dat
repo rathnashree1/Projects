@@ -1,0 +1,388 @@
+ ** -- Register/Field configuration -- **
+
+
+r DAT_cfgDAT1 1
+data_mem_max_addr 32 0 RW 0 557055 1 1 1
+
+r MIS_cfgMIS2 3
+EXTENSIONS 26 0 RO 0 1 1 1 1
+WLRL 4 26 RO 0 0 1 1 1
+MXL 2 30 RO 0 1 1 1 1
+
+r mar_cfgmar3 1
+ARCHITECTURE_ID 32 0 RO 0 0 1 1 1
+
+r mca_cfgmca4 8
+excode 12 0 RW 0 0 1 1 1
+reserved 4 12 RW 0 0 1 1 1
+mpil 8 16 RW 0 0 1 1 1
+reserveed 3 24 RW 0 0 1 1 1
+mpie 1 27 RW 0 0 1 1 1
+mpp 2 28 RW 0 0 1 1 1
+minhv 1 30 RW 0 0 1 1 1
+interrupt 1 31 RW 0 0 1 1 1
+
+r mco_cfgmco5 10
+CY 1 0 RW 0 0 1 1 1
+TM 1 1 RW 0 0 1 1 1
+IR 1 2 RW 0 0 1 1 1
+HPM3 1 3 RW 0 0 1 1 1
+HPM4 1 4 RW 0 0 1 1 1
+HPM5 1 5 RW 0 0 1 1 1
+reserveeeed 23 6 RW 0 0 1 1 1
+HPM29 1 29 RW 0 0 1 1 1
+HPM30 1 30 RW 0 0 1 1 1
+HPM31 1 31 RW 0 0 1 1 1
+
+r mco_cfgmco6 10
+CY 1 0 RW 0 0 1 1 1
+ZERO 1 1 RW 0 0 1 1 1
+IR 1 2 RW 0 0 1 1 1
+HPM3 1 3 RW 0 0 1 1 1
+HPM4 1 4 RW 0 0 1 1 1
+HPM5 1 5 RW 0 0 1 1 1
+reserveeeed 23 6 RW 0 0 1 1 1
+HPM29 1 29 RW 0 0 1 1 1
+HPM30 1 30 RW 0 0 1 1 1
+HPM31 1 31 RW 0 0 1 1 1
+
+r mcy_cfgmcy7 1
+mcycle 32 0 RW 0 0 1 1 1
+
+r mep_cfgmep8 1
+mepc 32 0 RW 0 0 1 1 1
+
+r mha_cfgmha9 1
+HART_ID 32 0 RO 0 0 1 1 1
+
+r mhp_cfgmhp10 1
+mhpcounter_10 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp11 1
+mhpcounter_11 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp12 1
+mhpcounter_12 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp13 1
+mhpcounter_13 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp14 1
+mhpcounter_14 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp15 1
+mhpcounter_15 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp16 1
+mhpcounter_16 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp17 1
+mhpcounter_17 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp18 1
+mhpcounter_18 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp19 1
+mhpcounter_19 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp20 1
+mhpcounter_20 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp21 1
+mhpcounter_21 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp22 1
+mhpcounter_22 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp23 1
+mhpcounter_23 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp24 1
+mhpcounter_24 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp25 1
+mhpcounter_25 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp26 1
+mhpcounter_26 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp27 1
+mhpcounter_27 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp28 1
+mhpcounter_28 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp29 1
+mhpcounter_29 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp30 1
+mhpcounter_3 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp31 1
+mhpcounter_30 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp32 1
+mhpcounter_31 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp33 1
+mhpcounter_4 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp34 1
+mhpcounter_5 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp35 1
+mhpcounter_6 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp36 1
+mhpcounter_7 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp37 1
+mhpcounter_8 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp38 1
+mhpcounter_9 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp39 1
+mhpevent_10 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp40 1
+mhpevent_11 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp41 1
+mhpevent_12 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp42 1
+mhpevent_13 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp43 1
+mhpevent_14 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp44 1
+mhpevent_15 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp45 1
+mhpevent_16 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp46 1
+mhpevent_17 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp47 1
+mhpevent_18 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp48 1
+mhpevent_19 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp49 1
+mhpevent_20 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp50 1
+mhpevent_21 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp51 1
+mhpevent_22 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp52 1
+mhpevent_23 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp53 1
+mhpevent_24 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp54 1
+mhpevent_25 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp55 1
+mhpevent_26 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp56 1
+mhpevent_27 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp57 1
+mhpevent_28 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp58 1
+mhpevent_29 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp59 1
+mhpevent_3 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp60 1
+mhpevent_30 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp61 1
+mhpevent_31 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp62 1
+mhpevent_4 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp63 1
+mhpevent_5 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp64 1
+mhpevent_6 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp65 1
+mhpevent_7 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp66 1
+mhpevent_8 32 0 RW 0 0 1 1 1
+
+r mhp_cfgmhp67 1
+mhpevent_9 32 0 RW 0 0 1 1 1
+
+r mie_cfgmie68 13
+USIE 1 0 RW 0 0 1 1 1
+SSIE 1 1 RW 0 0 1 1 1
+WPRI6 1 2 RW 0 0 1 1 1
+MSIE 1 3 RW 0 0 1 1 1
+UTIE 1 4 RW 0 0 1 1 1
+STIE 1 5 RW 0 0 1 1 1
+WPRI7 1 6 RW 0 0 1 1 1
+MTIE 1 7 RW 0 0 1 1 1
+UEIE 1 8 RW 0 0 1 1 1
+SEIE 1 9 RW 0 0 1 1 1
+WPRI8 1 10 RW 0 0 1 1 1
+MEIE 1 11 RW 0 0 1 1 1
+WPRI9 20 12 RW 0 0 1 1 1
+
+r mim_cfgmim69 1
+IMPLEMENTATION 32 0 RO 0 0 1 1 1
+
+r min_cfgmin70 1
+int_active_lvl_prio 32 0 RW 0 0 1 1 1
+
+r min_cfgmin71 1
+minstret 32 0 RW 0 0 1 1 1
+
+r mip_cfgmip72 13
+USIP 1 0 RW 0 0 1 1 1
+SSIP 1 1 RW 0 0 1 1 1
+WPRI 1 2 RW 0 0 1 1 1
+MSIP 1 3 RW 0 0 1 1 1
+UTIP 1 4 RW 0 0 1 1 1
+STIP 1 5 RW 0 0 1 1 1
+WPRI3 1 6 RW 0 0 1 1 1
+MTIP 1 7 RW 0 0 1 1 1
+UEIP 1 8 RW 0 0 1 1 1
+SEIP 1 9 RW 0 0 1 1 1
+WPRI4 1 10 RW 0 0 1 1 1
+MEIP 1 11 RW 0 0 1 1 1
+WPRI5 20 12 RW 0 0 1 1 1
+
+r msc_cfgmsc73 1
+MSCRATCH 32 0 RW 0 0 1 1 1
+
+r mst_cfgmst74 9
+rsvd_0 17 0 RO 0 0 1 1 1
+MPRV 1 17 RW 0 0 1 1 1
+SUM 1 18 RW 0 0 1 1 1
+MXR 1 19 RW 0 0 1 1 1
+TVM 1 20 RW 0 0 1 1 1
+TW 1 21 RW 0 0 1 1 1
+TSR 1 22 RW 0 0 1 1 1
+WPRI 8 23 RW 0 0 1 1 1
+SD 1 31 RW 0 0 1 1 1
+
+r mtv_cfgmtv75 1
+MTVAL 32 0 RW 0 0 1 1 1
+
+r mtv_cfgmtv76 2
+MODE 2 0 RW 0 0 1 1 1
+BASE 30 2 RW 0 512 1 1 1
+
+r mve_cfgmve77 2
+OFFSET 7 0 RO 0 0 1 1 1
+BANK 25 7 RO 0 0 1 1 1
+
+r uar_cfguar78 1
+uart 32 0 RW 0 0 1 1 1
+
+r zic_cfgzic79 1
+zic_base 32 0 RW 0 24 1 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b CSR_registers.CSR_reg_file 79 0 0 0 1 1 1
+T_DATA_MEM_MAX_ADDR_146 DAT_cfgDAT1 DATA_MEM_MAX_ADDR 3265 4 RW 0 1 8
+T_MISA_133 MIS_cfgMIS2 MISA 1 4 RO 0 1 8
+T_marchid_134 mar_cfgmar3 marchid 3090 4 RO 0 1 8
+T_mcause_153 mca_cfgmca4 mcause 66 4 RW 0 1 8
+T_mcounteren_148 mco_cfgmco5 mcounteren 6 4 RW 0 1 8
+T_mcountinhibit_152 mco_cfgmco6 mcountinhibit 32 4 RW 0 1 8
+T_mcycle_149 mcy_cfgmcy7 mcycle 2048 4 RW 0 1 8
+T_mepc_143 mep_cfgmep8 mepc 65 4 RW 0 1 8
+T_mhartid_137 mha_cfgmha9 mhartid 3092 4 RO 0 1 8
+T_mhpcounter_10_190 mhp_cfgmhp10 mhpcounter_10 2058 4 RW 0 1 8
+T_mhpcounter_11_191 mhp_cfgmhp11 mhpcounter_11 2059 4 RW 0 1 8
+T_mhpcounter_12_192 mhp_cfgmhp12 mhpcounter_12 2060 4 RW 0 1 8
+T_mhpcounter_13_193 mhp_cfgmhp13 mhpcounter_13 2061 4 RW 0 1 8
+T_mhpcounter_14_194 mhp_cfgmhp14 mhpcounter_14 2062 4 RW 0 1 8
+T_mhpcounter_15_195 mhp_cfgmhp15 mhpcounter_15 2063 4 RW 0 1 8
+T_mhpcounter_16_196 mhp_cfgmhp16 mhpcounter_16 2064 4 RW 0 1 8
+T_mhpcounter_17_197 mhp_cfgmhp17 mhpcounter_17 2065 4 RW 0 1 8
+T_mhpcounter_18_198 mhp_cfgmhp18 mhpcounter_18 2066 4 RW 0 1 8
+T_mhpcounter_19_199 mhp_cfgmhp19 mhpcounter_19 2067 4 RW 0 1 8
+T_mhpcounter_20_200 mhp_cfgmhp20 mhpcounter_20 2068 4 RW 0 1 8
+T_mhpcounter_21_201 mhp_cfgmhp21 mhpcounter_21 2069 4 RW 0 1 8
+T_mhpcounter_22_202 mhp_cfgmhp22 mhpcounter_22 2070 4 RW 0 1 8
+T_mhpcounter_23_203 mhp_cfgmhp23 mhpcounter_23 2071 4 RW 0 1 8
+T_mhpcounter_24_204 mhp_cfgmhp24 mhpcounter_24 2072 4 RW 0 1 8
+T_mhpcounter_25_205 mhp_cfgmhp25 mhpcounter_25 2073 4 RW 0 1 8
+T_mhpcounter_26_206 mhp_cfgmhp26 mhpcounter_26 2074 4 RW 0 1 8
+T_mhpcounter_27_207 mhp_cfgmhp27 mhpcounter_27 2075 4 RW 0 1 8
+T_mhpcounter_28_208 mhp_cfgmhp28 mhpcounter_28 2076 4 RW 0 1 8
+T_mhpcounter_29_209 mhp_cfgmhp29 mhpcounter_29 2077 4 RW 0 1 8
+T_mhpcounter_3_183 mhp_cfgmhp30 mhpcounter_3 2051 4 RW 0 1 8
+T_mhpcounter_30_210 mhp_cfgmhp31 mhpcounter_30 2078 4 RW 0 1 8
+T_mhpcounter_31_211 mhp_cfgmhp32 mhpcounter_31 2079 4 RW 0 1 8
+T_mhpcounter_4_184 mhp_cfgmhp33 mhpcounter_4 2052 4 RW 0 1 8
+T_mhpcounter_5_185 mhp_cfgmhp34 mhpcounter_5 2053 4 RW 0 1 8
+T_mhpcounter_6_186 mhp_cfgmhp35 mhpcounter_6 2054 4 RW 0 1 8
+T_mhpcounter_7_187 mhp_cfgmhp36 mhpcounter_7 2055 4 RW 0 1 8
+T_mhpcounter_8_188 mhp_cfgmhp37 mhpcounter_8 2056 4 RW 0 1 8
+T_mhpcounter_9_189 mhp_cfgmhp38 mhpcounter_9 2057 4 RW 0 1 8
+T_mhpevent_10_161 mhp_cfgmhp39 mhpevent_10 42 4 RW 0 1 8
+T_mhpevent_11_162 mhp_cfgmhp40 mhpevent_11 43 4 RW 0 1 8
+T_mhpevent_12_163 mhp_cfgmhp41 mhpevent_12 44 4 RW 0 1 8
+T_mhpevent_13_164 mhp_cfgmhp42 mhpevent_13 45 4 RW 0 1 8
+T_mhpevent_14_165 mhp_cfgmhp43 mhpevent_14 46 4 RW 0 1 8
+T_mhpevent_15_166 mhp_cfgmhp44 mhpevent_15 47 4 RW 0 1 8
+T_mhpevent_16_167 mhp_cfgmhp45 mhpevent_16 48 4 RW 0 1 8
+T_mhpevent_17_168 mhp_cfgmhp46 mhpevent_17 49 4 RW 0 1 8
+T_mhpevent_18_169 mhp_cfgmhp47 mhpevent_18 50 4 RW 0 1 8
+T_mhpevent_19_170 mhp_cfgmhp48 mhpevent_19 51 4 RW 0 1 8
+T_mhpevent_20_171 mhp_cfgmhp49 mhpevent_20 52 4 RW 0 1 8
+T_mhpevent_21_172 mhp_cfgmhp50 mhpevent_21 53 4 RW 0 1 8
+T_mhpevent_22_173 mhp_cfgmhp51 mhpevent_22 54 4 RW 0 1 8
+T_mhpevent_23_174 mhp_cfgmhp52 mhpevent_23 55 4 RW 0 1 8
+T_mhpevent_24_175 mhp_cfgmhp53 mhpevent_24 56 4 RW 0 1 8
+T_mhpevent_25_176 mhp_cfgmhp54 mhpevent_25 57 4 RW 0 1 8
+T_mhpevent_26_177 mhp_cfgmhp55 mhpevent_26 58 4 RW 0 1 8
+T_mhpevent_27_178 mhp_cfgmhp56 mhpevent_27 59 4 RW 0 1 8
+T_mhpevent_28_179 mhp_cfgmhp57 mhpevent_28 60 4 RW 0 1 8
+T_mhpevent_29_180 mhp_cfgmhp58 mhpevent_29 61 4 RW 0 1 8
+T_mhpevent_3_154 mhp_cfgmhp59 mhpevent_3 35 4 RW 0 1 8
+T_mhpevent_30_181 mhp_cfgmhp60 mhpevent_30 62 4 RW 0 1 8
+T_mhpevent_31_182 mhp_cfgmhp61 mhpevent_31 63 4 RW 0 1 8
+T_mhpevent_4_155 mhp_cfgmhp62 mhpevent_4 36 4 RW 0 1 8
+T_mhpevent_5_156 mhp_cfgmhp63 mhpevent_5 37 4 RW 0 1 8
+T_mhpevent_6_157 mhp_cfgmhp64 mhpevent_6 38 4 RW 0 1 8
+T_mhpevent_7_158 mhp_cfgmhp65 mhpevent_7 39 4 RW 0 1 8
+T_mhpevent_8_159 mhp_cfgmhp66 mhpevent_8 40 4 RW 0 1 8
+T_mhpevent_9_160 mhp_cfgmhp67 mhpevent_9 41 4 RW 0 1 8
+T_mie_142 mie_cfgmie68 mie 4 4 RW 0 1 8
+T_mimpid_136 mim_cfgmim69 mimpid 3091 4 RO 0 1 8
+T_minstatus_151 min_cfgmin70 minstatus 3264 4 RW 0 1 8
+T_minstret_150 min_cfgmin71 minstret 2050 4 RW 0 1 8
+T_mip_141 mip_cfgmip72 mip 68 4 RW 0 1 8
+T_mscratch_139 msc_cfgmsc73 mscratch 64 4 RW 0 1 8
+T_mstatus_138 mst_cfgmst74 mstatus 0 4 RW 0 1 8
+T_mtval_140 mtv_cfgmtv75 mtval 67 4 RW 0 1 8
+T_mtvec_144 mtv_cfgmtv76 mtvec 5 4 RW 0 1 8
+T_mvendorid_135 mve_cfgmve77 mvendorid 3089 4 RO 0 1 8
+T_uart_reset_csr_147 uar_cfguar78 uart_reset_csr 1216 4 RW 0 1 8
+T_zic_base_145 zic_cfgzic79 zic_base 2240 4 RW 0 1 8
+

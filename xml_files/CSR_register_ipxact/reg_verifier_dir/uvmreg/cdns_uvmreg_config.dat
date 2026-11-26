@@ -1,0 +1,26 @@
+ ** -- Register/Field configuration -- **
+
+
+r MIS_cfgMIS1 4
+EXTENTIONS 26 0 RO 0 1 1 1 1
+WLRL 3 26 RO 0 0 1 1 1
+rsvd_0 1 29 RO 0 0 1 1 1
+MXL 2 30 RO 0 1 1 1 1
+
+r mar_cfgmar2 1
+ARCHITECTURE_ID 32 0 RO 0 0 1 1 1
+
+r msc_cfgmsc3 1
+MSCRATCH 32 0 RW 0 0 1 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b CSR_registers.CSR_reg_file 3 0 0 0 1 1 1
+T_MISA_8 MIS_cfgMIS1 MISA 1 4 RO 0 1 8
+T_marchid_9 mar_cfgmar2 marchid 3090 4 RO 0 1 8
+T_mscratch_10 msc_cfgmsc3 mscratch 64 4 RW 0 1 8
+

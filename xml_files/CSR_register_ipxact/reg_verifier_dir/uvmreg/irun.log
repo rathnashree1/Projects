@@ -1,0 +1,104 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Sep 22, 2023 at 09:04:28 IST
+irun
+	-uvmhome default
+	./cdns_uvmreg_utils_pkg.sv
+	./cdns_uvmreg_rdb.sv
+	./quicktest.sv
+	-vclass_ext
+	+UVM_TESTNAME=qt_test
+Loading snapshot worklib.test:sv .................... Done
+SVSEED default: 1
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> source /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+ncsim> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (15.20-s051)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test qt_test...
+-------------------------------------------------------------------------------------------------------
+Name                   Type               Size  Value                                                  
+-------------------------------------------------------------------------------------------------------
+model                  CSR_registers_t    -     @3688                                                  
+  CSR_reg_file         T_CSR_reg_file_11  -     @3712                                                  
+    MISA               T_MISA_8           -     @3747                                                  
+      EXTENTIONS       uvm_reg_field      ...    RO MISA[25:0]=26'h0000000                             
+      WLRL             uvm_reg_field      ...    RO MISA[28:26]=3'h0                                   
+      rsvd_0           uvm_reg_field      ...    RO MISA[29:29]=1'h0                                   
+      MXL              uvm_reg_field      ...    RO MISA[31:30]=2'h0                                   
+    marchid            T_marchid_9        -     @3755                                                  
+      ARCHITECTURE_ID  uvm_reg_field      ...    RO marchid[31:0]=32'h00000000                         
+    mscratch           T_mscratch_10      -     @3779                                                  
+      MSCRATCH         uvm_reg_field      ...    RW mscratch[31:0]=32'h00000000                        
+    register_block     uvm_reg_map        0     id=@3701 seqr=HI0.sqr offset=0x0 size=0x42 baseaddr=0x0
+      CSR_reg_file     uvm_reg_map        0     id=@3736 seqr=HI0.sqr offset=0x0 size=0x41 baseaddr=0x0
+-------------------------------------------------------------------------------------------------------
+UVM_INFO ./quicktest.sv(32) @ 0: HI0.drv [DRV] sending item
+transaction
+data:"'{kind:UVM_WRITE, addr:'h1, data:'h47f8258f, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 10: HI0.drv [DRV] sending item complete
+transaction
+UVM_INFO ./quicktest.sv(32) @ 15: HI0.drv [DRV] sending item
+data:"'{kind:UVM_WRITE, addr:'hc12, data:'h12675f24, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 25: HI0.drv [DRV] sending item complete
+transaction
+UVM_INFO ./quicktest.sv(32) @ 30: HI0.drv [DRV] sending item
+data:"'{kind:UVM_WRITE, addr:'h40, data:'ha9e99853, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 40: HI0.drv [DRV] sending item complete
+transaction
+UVM_INFO ./quicktest.sv(32) @ 45: HI0.drv [DRV] sending item
+data:"'{kind:UVM_READ, addr:'h1, data:'h0, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 55: HI0.drv [DRV] sending item complete
+transaction
+UVM_INFO ./quicktest.sv(32) @ 60: HI0.drv [DRV] sending item
+data:"'{kind:UVM_READ, addr:'hc12, data:'h0, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 70: HI0.drv [DRV] sending item complete
+transaction
+UVM_INFO ./quicktest.sv(32) @ 75: HI0.drv [DRV] sending item
+data:"'{kind:UVM_READ, addr:'h40, data:'h0, n_bits:32, byte_en:'hff, status:UVM_IS_OK}"
+UVM_INFO ./quicktest.sv(37) @ 85: HI0.drv [DRV] sending item complete
+UVM_INFO /tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 85: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   14
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[DRV]    12
+[RNTST]     1
+[TEST_DONE]     1
+Simulation complete via $finish(1) at time 85 NS + 49
+/tools/cadence/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s051: Exiting on Sep 22, 2023 at 09:04:28 IST  (total: 00:00:00)

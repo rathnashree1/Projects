@@ -1,0 +1,6 @@
+ 
+r CSR_reg_file.MISA misa_o 0 RTL 
+r CSR_reg_file.marchid marchid_o 0 RTL 
+r CSR_reg_file.mscratch mscratch_o 0 RTL 
+b CSR_reg_file DUT.csr_top_inst.csr_reg_file_inst 0 RTL 
+

@@ -1,0 +1,16 @@
+ ** -- Register/Field configuration -- **
+
+
+r INT_cfgINT1 2
+status 16 0 RW 0 4660 1 1 1
+mask 16 16 RW 0 0 1 1 1
+
+
+ ** --  RegFiles configuration -- **
+
+
+ ** --  Blocks configuration -- **
+
+b dma.dma_reg_file 1 0 0 0 1 1 1
+T_INTR_4 INT_cfgINT1 INTR 0 4 RW 0 1 8
+

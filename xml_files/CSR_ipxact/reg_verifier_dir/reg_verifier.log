@@ -1,0 +1,63 @@
+Activation command: reg_verifier -top csr_registers.xml -domain uvmreg -dut_name CSR_registers -quicktest
+------------------
+Runnning glue.103s released 2016-07-22T09:01:06.067172+00:00 build-tag: jenkins-11_manual_build_glue_release-205
+
+Packaged as 15.20.050-s released 2018-04-22T10:25:54.531601+00:00
+
+Command Line Arguments:
+    -headless
+    -logfile ./reg_verifier_dir/reg_verifier
+    -execute /tmp/reg_verifier_6225.js
+Environment:
+
+
+Initializing
+
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.svn] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.blueprint] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.ttsoma] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.irun_3step] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.arm_sw_build] to script generation flow [top_flow].
+At tti_bnr_top_flow_plugin.register_package() [Log]: Register B&R plugin [tti_bnr.relocate] to script generation flow [top_flow].
+Initialize time (ms): 471
+
+Package main.init() done.
+
+(----------13 September 2023 7:33:33 pm----------)
+
+Loading script /tmp/reg_verifier_6225.js
+
+*** Warning: An existing application process is being replaced
+
+Reading XML file csr_registers.xml
+
+Parsing csr_registers.xml
+
+Adding ipxact source library location ./
+
+Importing ipxact source csr_registers.xml
+
+Trying license checkout for: Affirma_sim_analysis_env at 7:33:38.473691 pm
+
+Checked-out license for: Affirma_sim_analysis_env at 7:33:38.547021 pm
+
+Generating code for domain 'uvmreg' in dir '/home/sgeuser30/Desktop/WORK_PS_RATHNASHREE/ipxact_xml_registers/CSR_ipxact/reg_verifier_dir/uvmreg'
+
+  Generating cdns_uvmreg_rdb.sv ...
+
+  Generating cdns_uvmreg_config.dat ...
+
+  Generating cdns_uvmreg_hdlpaths.dat ...
+
+  Generating files for quicktest.sv & Makefile ...
+
+  Generating cdns_uvmreg_utils_pkg.sv ...
+
+Code generation complete.
+
+Execution time (ms): 5089
+
+Execution done - exiting.
+
+(----------13 September 2023 7:33:38 pm----------)
+
