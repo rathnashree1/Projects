@@ -1,0 +1,295 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Apr 03, 2023 at 02:27:15 IST
+xrun
+	-access +rwc
+	-f compile_list.f
+		./../tue/src/tue_macros.svh
+		./../tue/src/tue_pkg.sv
+		./../../rggen-sv-rtl/rggen_backdoor_pkg.sv
+		./../../rggen-sv-rtl/rggen_backdoor_if.sv
+		./../rggen-sv-ral/rggen_ral_backdoor_pkg.sv
+		./../rggen-sv-ral/rggen_ral_pkg.sv
+		./../../rggen-sv-rtl/rggen_rtl_pkg.sv
+		./../../rggen-sv-rtl/rggen_bit_field_if.sv
+		./../../rggen-sv-rtl/rggen_backdoor.sv
+		./../rggen-sv-ral/rggen_ral_macros.svh
+		./../../rggen/rggen_adapter_common.v
+		./../../rggen/rggen_apb_adapter.v
+		./../../rggen/rggen_or_reducer.v
+		./../../rggen/rggen_bit_field.v
+		./../../rggen/rggen_bit_field_w01trg.v
+		./../../rggen/rggen_address_decoder.v
+		./../../rggen/rggen_default_register.v
+		./../../rggen/rggen_register_common.v
+		./../../rggen/rggen_apb_bridge.v
+		./../../rggen/rggen_mux.v
+		./../dma_interface.sv
+		./../package/dma_package.sv
+		./../dma_top.sv
+		./../../RTL/dma.sv
+	+UVM_TESTNAME=dma_reg_test
+	-uvmhome CDNS-1.2
+	+define+RGGEN_ENABLE_BACKDOOR
+Recompiling... reason: file '../sequence_RAL/seq_dma.sv' is newer than expected.
+	expected: Mon Apr  3 02:21:58 2023
+	actual:   Mon Apr  3 02:27:13 2023
+Compiling UVM packages (uvm_pkg.sv cdns_uvm_pkg.sv) using uvmhome location /tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2
+file: ./../tue/src/tue_pkg.sv
+package tue_pkg;
+              |
+xmvlog: *W,TSNSPK (./../tue/src/tue_pkg.sv,20|14): `timescale is not specified for the package.  The default timescale of 1ns/1ns will be assumed for this package.
+file: ./../rggen-sv-ral/rggen_ral_backdoor_pkg.sv
+    task wait_for_change(uvm_object element);
+                       |
+xmvlog: *W,CVMLCL (./../rggen-sv-ral/rggen_ral_backdoor_pkg.sv,22|23): Virtual method 'rggen_backdoor::wait_for_change' method local qualifier does not match base class 'uvm_reg_backdoor'.
+file: ./../rggen-sv-ral/rggen_ral_pkg.sv
+    set_access("RO"); //  do paredict as RO type
+             |
+xmvlog: *W,FUNTSK (./../rggen-sv-ral/rggen_ral_row0trg_row1trg_field.svh,54|13): function called as a task without void'().
+    set_access(access);
+             |
+xmvlog: *W,FUNTSK (./../rggen-sv-ral/rggen_ral_row0trg_row1trg_field.svh,56|13): function called as a task without void'().
+file: ./../dma_interface.sv
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../dma_interface.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+file: ./../package/dma_package.sv
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../package/dma_package.sv,23|112): error-prone block comment nested within block comment [2.3(IEEE)].
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/agent_RAL/dma_seq_item.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/agent_RAL/dma_seq_item.sv line 22, file: ./../package/dma_package.sv line 33)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/agent_RAL/dma_sequencer.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/agent_RAL/dma_sequencer.sv line 22, file: ./../package/dma_package.sv line 34)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/agent_RAL/dma_driver.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/agent_RAL/dma_driver.sv line 22, file: ./../package/dma_package.sv line 39)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/agent_RAL/dma_agent.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/agent_RAL/dma_agent.sv line 22, file: ./../package/dma_package.sv line 40)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/RAL_model/regfile/DMA_reg.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/RAL_model/regfile/DMA_reg.sv line 22, file: ./../package/dma_package.sv line 44)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/ral_env/RAL_model/regfile/DMA_block.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/ral_env/RAL_model/regfile/DMA_block.sv line 22, file: ./../package/dma_package.sv line 45)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../sequence_RAL/uvm_hw_reg_seq.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../sequence_RAL/uvm_hw_reg_seq.sv line 22, file: ./../package/dma_package.sv line 50)
+    /*regmodel.reset();
+     |
+xmvlog: *W,NOCMIC (./../sequence_RAL/uvm_hw_reg_seq.sv,106|5): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../sequence_RAL/uvm_hw_reg_seq.sv line 106, file: ./../package/dma_package.sv line 50)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../sequence_RAL/seq_dma.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../sequence_RAL/seq_dma.sv line 22, file: ./../package/dma_package.sv line 51)
+ /*   regmodel.register_0.predict(32'h5643);
+  |
+xmvlog: *W,NOCMIC (./../sequence_RAL/seq_dma.sv,59|2): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../sequence_RAL/seq_dma.sv line 59, file: ./../package/dma_package.sv line 51)
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                               |
+xmvlog: *W,NOCMIC (./../ral_test/uvm_hw_reg_rst_test.sv,22|111): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/uvm_hw_reg_rst_test.sv line 22, file: ./../package/dma_package.sv line 55)
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../ral_test/dma_reg_test.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+(`include file: ./../ral_test/dma_reg_test.sv line 22, file: ./../package/dma_package.sv line 56)
+    uvm_config_db#(DMA_block_model)::get(uvm_root::get(),get_full_name(),"regmodel_db",regmodel);
+                                       |
+xmvlog: *W,FUNTSK (./../ral_test/ral_env/env_dma.sv,57|39): function called as a task without void'().
+    uvm_config_db#(DMA_block_model)::get(uvm_root::get(),"","regmodel_db",regmodel);
+                                       |
+xmvlog: *W,FUNTSK (./../sequence_RAL/uvm_hw_reg_seq.sv,50|39): function called as a task without void'().
+    regmodel.register_0.predict(rdata);
+                              |
+xmvlog: *W,FUNTSK (./../sequence_RAL/uvm_hw_reg_seq.sv,79|30): function called as a task without void'().
+    uvm_config_db#(DMA_block_model)::get(uvm_root::get(),"","regmodel_db",regmodel);
+                                       |
+xmvlog: *W,FUNTSK (./../sequence_RAL/seq_dma.sv,50|39): function called as a task without void'().
+	package worklib.dma_package:sv
+		errors: 0, warnings: 16
+file: ./../dma_top.sv
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../dma_top.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+	module worklib.tbench_top:sv
+		errors: 0, warnings: 0
+file: ./../../RTL/dma.sv
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (./../../RTL/dma.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 4
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+  DMA DUT (
+        |
+xmelab: *W,CUVWSI (../dma_top.sv,65|8): 1 input port was not connected:
+xmelab: (/home/sgeuser30/Desktop/WORK_PS_RATHNASHREE/UVM_projects/RAL_Projects/UVM_RAL_new_3_11/RTL/dma.sv,44): i_pwrite
+
+    .INSERT_SLICER        (INSERT_SLICER)
+                 |
+xmelab: *W,CUVUKP (/home/sgeuser30/Desktop/WORK_PS_RATHNASHREE/UVM_projects/RAL_Projects/UVM_RAL_new_3_11/RTL/dma.sv,72|17): The name 'INSERT_SLICER' is not declared in the instantiated module (defined at /home/sgeuser30/Desktop/WORK_PS_RATHNASHREE/UVM_projects/RAL_Projects/UVM_RAL_new_3_11/rggen/rggen_apb_adapter.v,3).
+	Top level design units:
+		$unit_0x6719d682
+		uvm_pkg
+		cdns_uvmapi
+		cdns_assert2uvm_pkg
+		cdns_uvm_pkg
+		tue_pkg
+		rggen_backdoor_pkg
+		rggen_ral_backdoor_pkg
+		rggen_ral_pkg
+		dma_package
+		rggen_bit_field_if
+		rggen_bit_field_w01trg
+		rggen_apb_bridge
+		tbench_top
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+    .o_register_0_status (intf.o_register)
+                                        |
+xmelab: *W,CUVMPW (../dma_top.sv,78|40): port sizes differ in port connection(1/31) for the instance(tbench_top) .
+    task wait_for_change(uvm_object element);
+                       |
+xmelab: *W,CVMLCL (../rggen-sv-ral/rggen_ral_backdoor_pkg.sv,22|23): Virtual method 'rggen_backdoor::wait_for_change' method local qualifier does not match base class 'uvm_reg_backdoor'.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.uvm_pkg:sv <0x29747d2f>
+			streams:  21, words: 22446
+		worklib.uvm_pkg:sv <0x59a6b276>
+			streams:  52, words: 81539
+		worklib.uvm_pkg:sv <0x12d7ef49>
+			streams:  21, words: 18687
+		worklib.dma_package:sv <0x78e8d6d3>
+			streams:  22, words: 26081
+		worklib.uvm_pkg:sv <0x1d8231ad>
+			streams:  23, words: 27745
+		worklib.uvm_pkg:sv <0x3ea22953>
+			streams: 106, words: 162491
+		worklib.uvm_pkg:sv <0x3208df0c>
+			streams:  22, words: 22467
+		worklib.uvm_pkg:sv <0x6b6b6fbc>
+			streams:  62, words: 75395
+		worklib.uvm_pkg:sv <0x36ff5905>
+			streams: 262, words: 318649
+		worklib.uvm_pkg:sv <0x3c2d406d>
+			streams:  24, words: 30504
+		worklib.uvm_pkg:sv <0x662bbc94>
+			streams:  22, words: 95668
+		worklib.dma_package:sv <0x437870b8>
+			streams:   6, words:  4220
+		worklib.dma_package:sv <0x5251346b>
+			streams:   6, words:  3722
+		worklib.tbench_top:sv <0x1c199603>
+			streams:  69, words: 87278
+		worklib.dma_package:sv <0x51f6c0fe>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                      14      13
+		Interfaces:                    3       3
+		Verilog packages:              9      10
+		Registers:                 19906   13293
+		Scalar wires:                 56       -
+		Expanded wires:              128       5
+		Vectored wires:               66       -
+		Named events:                  5      13
+		Always blocks:                 9      12
+		Initial blocks:              412     192
+		Clocking blocks:               1       1
+		Clocking items:                6       6
+		Parallel blocks:              27      28
+		Cont. assignments:            51      88
+		Pseudo assignments:           20      20
+		Assertions:                    4       4
+		Compilation units:             1       1
+		SV Class declarations:       287     424
+		SV Class specializations:    561     561
+		Simulation timescale:        1ps
+	Writing initial simulation snapshot: worklib.rggen_bit_field_if:sv
+Loading snapshot worklib.rggen_bit_field_if:sv .................... Done
+SVSEED default: 1
+xmsim: *W,RNDXCELON: A newer version of the SystemVerilog constraint solver is being used which has better support for array-solving, new solve-order mechanism, and seed stability enhancements..
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /tools/cadence_march2021/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> source /tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2/additions/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+UVM_INFO /tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(412) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+CDNS-UVM-1.2 (20.09-s009)
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO ./../ral_test/dma_model_base_test.sv(39) @ 0: uvm_test_top [uvm_test_top] base test
+UVM_INFO @ 0: reporter [RNTST] Running test dma_reg_test...
+UVM_INFO ./../ral_test/ral_env/env_dma.sv(45) @ 0: uvm_test_top.env [env] environment
+UVM_INFO ./../ral_test/ral_env/agent_RAL/dma_agent.sv(47) @ 0: uvm_test_top.env.dma_agnt [dma_agnt] agent
+UVM_INFO ./../ral_test/ral_env/agent_RAL/dma_seq_item.sv(72) @ 0: reporter@@t [t] seq item
+UVM_INFO ./../ral_test/ral_env/adapter/dma_adapter.sv(9) @ 0: reporter [m_adapter] adapter
+UVM_INFO ./../ral_test/ral_env/agent_RAL/dma_driver.sv(44) @ 0: uvm_test_top.env.dma_agnt.driver [driver] driver
+UVM_INFO ./../ral_test/ral_env/agent_RAL/dma_sequencer.sv(37) @ 0: uvm_test_top.env.dma_agnt.sequencer [sequencer] sequencer
+-------------------------------------------------------------------------
+Name                       Type                               Size  Value
+-------------------------------------------------------------------------
+uvm_test_top               dma_reg_test                       -     @2105
+  env                      dma_model_env                      -     @2173
+    dma_agnt               dma_agent                          -     @2223
+      driver               dma_driver                         -     @2481
+        rsp_port           uvm_analysis_port                  -     @2586
+        seq_item_port      uvm_seq_item_pull_port             -     @2534
+      sequencer            dma_sequencer                      -     @2401
+        rsp_export         uvm_analysis_export                -     @2679
+        seq_item_export    uvm_seq_item_pull_imp              -     @3239
+        arbitration_queue  array                              0     -    
+        lock_queue         array                              0     -    
+        num_last_reqs      integral                           32    'd1  
+        num_last_rsps      integral                           32    'd1  
+    dma_predictor          uvm_reg_predictor #(dma_seq_item)  -     @2208
+      bus_in               uvm_analysis_imp                   -     @2310
+      reg_ap               uvm_analysis_port                  -     @2362
+-------------------------------------------------------------------------
+SDI/Verilog Transaction Recording Facility Version 20.09-s009
+xmsim: *E,TRNULLID: NULL pointer dereference.
+          File: ../rggen-sv-ral/rggen_ral_backdoor_pkg.sv, line = 40, pos = 8
+         Scope: worklib.rggen_ral_backdoor_pkg::rggen_backdoor@3309_4.write
+          Time: 0 FS + 47
+Verilog Stack Trace:
+0: task worklib.rggen_ral_backdoor_pkg::rggen_backdoor@3309_4.write at ../rggen-sv-ral/rggen_ral_backdoor_pkg.sv:40
+1: task worklib.rggen_ral_pkg::rggen_ral_reg@2442_1.backdoor_write at ../rggen-sv-ral/rggen_ral_reg.svh:26
+2: task worklib.uvm_pkg::uvm_reg@2442_1.poke at /tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2/sv/src/reg/uvm_reg.svh:2808
+3: task worklib.dma_package::dma_reg_seq@2205_5.body at ../sequence_RAL/seq_dma.sv:80
+4: process in worklib.uvm_pkg::uvm_sequence_base@2205_5.start at /tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2/sv/src/seq/uvm_sequence_base.svh:347
+
+
+../rggen-sv-ral/rggen_ral_backdoor_pkg.sv:40       vif.backdoor_write(mask, data);
+xcelium> exit
+TOOL:	xrun(64)	20.09-s009: Exiting on Apr 03, 2023 at 02:27:20 IST  (total: 00:00:05)

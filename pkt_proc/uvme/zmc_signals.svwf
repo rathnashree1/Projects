@@ -1,0 +1,459 @@
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+array unset createdGroup
+array set createdGroup {}
+#
+# Groups
+#
+if {[catch {group get -using [list DUT_TOP]}]} {
+set createdGroup([list DUT_TOP]) 1
+catch {group new -name DUT_TOP -overlay 0}
+}
+if {[catch {group get -using [list mem_ctrl_inst]}]} {
+set createdGroup([list mem_ctrl_inst]) 1
+catch {group new -name mem_ctrl_inst -overlay 0}
+}
+if {[catch {group get -using [list ECC_decoding_inst]}]} {
+set createdGroup([list ECC_decoding_inst]) 1
+catch {group new -name ECC_decoding_inst -overlay 0}
+}
+if {[catch {group get -using [list ECC_encoding_inst]}]} {
+set createdGroup([list ECC_encoding_inst]) 1
+catch {group new -name ECC_encoding_inst -overlay 0}
+}
+if {[catch {group get -using [list single port ram_inst]}]} {
+set createdGroup([list single port ram_inst]) 1
+catch {group new -name {single port ram_inst} -overlay 0}
+}
+if {[info exists createdGroup([list DUT_TOP])]} {
+group using DUT_TOP
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_clk}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_sw_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_mem_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_psel}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_penable}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_pstrb[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_pwdata[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_pwrite}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_ECC_STAUS_REG_clear}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.i_paddr[9:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_rd_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_addr_bus[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_rd_strobe[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_wr_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_wr_strobe[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_write_data_bus[31:0]}]} ] \
+    {### cdivider} \
+    [subst  {[format {mem_cntrl_tb_top.DUT.ECC_interrupt}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.MEM_rst_ACK}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.o_ECC_STAUS_REG[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.zmc_top_data_out[31:0]}]} ]
+}
+
+if {[info exists createdGroup([list mem_ctrl_inst])]} {
+group using mem_ctrl_inst
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_mem_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rd_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rd_strobe[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_sw_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_wr_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_wr_strobe[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_write_data_bus[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_ECC_STAUS_REG_ECC_STATUS_clear}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_paddr[9:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_penable}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_psel}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pstrb[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pwdata[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pwrite}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_clk}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_rd_data[38:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_addr_bus[31:0]}]} ] \
+    {### cdivider} \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_addr[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_rd_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_wr_data[38:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_wr_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_interrupt}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_data_out[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_rst_ACK}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.o_ECC_STAUS_REG_ECC_STATUS[31:0]}]} ]
+}
+
+if {[info exists createdGroup([list ECC_decoding_inst])]} {
+group using ECC_decoding_inst
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_clk}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_sw_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_en[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_irq_en[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_addr_i[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_data_i[38:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_en_i}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_strobe[3:0]}]} ] \
+    {### cdivider} \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_en_o}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_data_o[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_addr_o[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_pwrite}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_pstrb[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_psel}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_penable}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_paddr[9:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.error_type[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_interrupt}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.data_valid}]} ]
+}
+
+if {[info exists createdGroup([list ECC_encoding_inst])]} {
+group using ECC_encoding_inst
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_strobe[3:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_en_i}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_addr_i[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_sw_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_clk}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ECC_en[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.data_in[31:0]}]} ] \
+    {### cdivider} \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_en_o}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.encoded_data[38:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_addr_o[31:0]}]} ]
+}
+
+if {[info exists createdGroup([list single port ram_inst])]} {
+group using {single port ram_inst}
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_mem_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_clk}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rstn}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rd_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_addr[31:0]}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_wr_en}]} ] \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_wr_data[38:0]}]} ] \
+    {### cdivider} \
+    [subst  {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rd_data[38:0]}]} ] \
+    {### cdivider}
+}
+
+
+set groupId0 [waveform add -groups DUT_TOP]
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_clk}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_rstn}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_sw_rstn}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_mem_rstn}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_psel}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_penable}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_pstrb[3:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_pwdata[31:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_pwrite}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_ECC_STAUS_REG_clear}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.i_paddr[9:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_rd_en}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_addr_bus[31:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_rd_strobe[3:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_wr_en}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_wr_strobe[3:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_write_data_bus[31:0]}]} {-color #ff00ff -namecolor #ffffff -bgcolor #000000}
+    cdivider {-namecolor #00ffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.ECC_interrupt}]} {-color #9900ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.MEM_rst_ACK}]} {-color #9900ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.o_ECC_STAUS_REG[31:0]}]} {-color #9900ff -namecolor #ffffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.zmc_top_data_out[31:0]}]} {-color #9900ff -namecolor #ffffff -bgcolor #000000}
+}] childcmds {
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+set id [waveform add -cdivider divider]
+
+set groupId0 [waveform add -groups mem_ctrl_inst]
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_mem_rstn}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rd_en}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rd_strobe[3:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_rstn}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_sw_rstn}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_wr_en}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_wr_strobe[3:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_write_data_bus[31:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_ECC_STAUS_REG_ECC_STATUS_clear}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_paddr[9:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_penable}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_psel}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pstrb[3:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pwdata[31:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.i_pwrite}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_clk}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_rd_data[38:0]}]} {-color #ff9900}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_addr_bus[31:0]}]} {-color #ff9900}
+    cdivider {-namecolor #00ffff -bgcolor #000000}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_addr[31:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_en}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_rd_en}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_wr_data[38:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.BRAM_wr_en}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_interrupt}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_ctrl_data_out[31:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.MEM_rst_ACK}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.o_ECC_STAUS_REG_ECC_STATUS[31:0]}]} {-color #00ffff}
+}] childcmds {
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+set id [waveform add -cdivider divider]
+
+set groupId0 [waveform add -groups ECC_decoding_inst]
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_clk}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_decoding_sw_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_en[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_irq_en[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_addr_i[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_data_i[38:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_en_i}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_strobe[3:0]}]} {-color #ffff00}
+    cdivider {-namecolor #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_en_o}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_data_o[31:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.rd_addr_o[31:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_pwrite}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_pstrb[3:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_psel}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_penable}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.i_paddr[9:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.error_type[31:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.ECC_interrupt}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_decoding_inst.data_valid}]} {-color #00ffff}
+}] childcmds {
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+set id [waveform add -cdivider divider]
+
+set groupId0 [waveform add -groups ECC_encoding_inst]
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_strobe[3:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_en_i}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_addr_i[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_sw_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ecc_enc_clk}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.ECC_en[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.data_in[31:0]}]} {-color #ffff00}
+    cdivider {-namecolor #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_en_o}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.encoded_data[38:0]}]} {-color #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.mem_ctrl_inst.ECC_encoding_inst.wr_addr_o[31:0]}]} {-color #00ffff}
+}] childcmds {
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+set id [waveform add -cdivider divider]
+
+set groupId0 [waveform add -groups {{single port ram_inst}}]
+waveform format $groupId0 -namecolor #ffffff
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_mem_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_clk}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rstn}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_en}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rd_en}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_addr[31:0]}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_wr_en}]} {-color #ffff00}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_wr_data[38:0]}]} {-color #ffff00}
+    cdivider {-namecolor #00ffff}
+    {[format {mem_cntrl_tb_top.DUT.single_port_ram_inst.RAM_rd_data[38:0]}]} {-color #00ffff}
+    cdivider {}
+}] childcmds {
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+
+waveform xview limits 0 600ns

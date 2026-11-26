@@ -1,0 +1,1 @@
+s1(13Nov2023:13:24:23):  xrun -access +rwc -f compile_list.f +UVM_TESTNAME=mem_test -uvmhome CDNS-1.1d 

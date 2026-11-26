@@ -1,0 +1,2 @@
+s1(24Jul2023:16:08:55):  xrun -access +rwc dma_predictor.sv -uvmhome CDNS-1.1d 
+s2(24Jul2023:16:09:42):  xrun -access +rwc dma_predictor.sv -uvmhome CDNS-1.1d 

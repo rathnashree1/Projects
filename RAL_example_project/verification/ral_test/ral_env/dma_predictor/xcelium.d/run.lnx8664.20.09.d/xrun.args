@@ -1,0 +1,9 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-access
++rwc
+dma_predictor.sv
+-uvmhome
+CDNS-1.1d

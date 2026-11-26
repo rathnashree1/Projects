@@ -1,0 +1,30 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Jul 24, 2023 at 16:09:41 IST
+xrun
+	-access +rwc
+	dma_predictor.sv
+	-uvmhome CDNS-1.1d
+file: dma_predictor.sv
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+                                                                                                                |
+xmvlog: *W,NOCMIC (dma_predictor.sv,22|112): error-prone block comment nested within block comment [2.3(IEEE)].
+class dma_predictor extends uvm_reg_predictor;
+                                            |
+xmvlog: *E,SVNOTY (dma_predictor.sv,24|44): Syntactically this identifier appears to begin a datatype but it does not refer to a visible datatype in the current scope.
+  DMA_block_model regmodel;
+                |
+xmvlog: *E,NOIPRT (dma_predictor.sv,26|16): Unrecognized declaration 'DMA_block_model' could be an unsupported keyword, a spelling mistake or missing instance port list '()' [SystemVerilog].
+    super.new(name);
+        |
+xmvlog: *E,CLSSPX (dma_predictor.sv,28|8): 'super' can only be used within a class scope that derives from a base class.
+  virtual function void predict(DMA_block_model regmodel, uvm_reg_addr addr, bit value);
+                                              |
+xmvlog: *E,SVNOTY (dma_predictor.sv,33|46): Syntactically this identifier appears to begin a datatype but it does not refer to a visible datatype in the current scope.
+  virtual function void predict(DMA_block_model regmodel, uvm_reg_addr addr, bit value);
+                                                                     |
+xmvlog: *E,EXPCORP (dma_predictor.sv,33|69): Expecting a ',' or ')' [12.3.2(IEEE)].
+xmvlog: *W,NOTOPL: no top-level unit found, must have recursive instances.
+	Total errors/warnings found outside modules and primitives:
+		errors: 5, warnings: 2
+xrun: *E,VLGERR: An error occurred during parsing.  Review the log file for errors with the code *E and fix those identified problems to proceed.  Exiting with code (status 1).
+TOOL:	xrun(64)	20.09-s009: Exiting on Jul 24, 2023 at 16:09:42 IST  (total: 00:00:01)

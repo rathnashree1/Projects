@@ -1,0 +1,89 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Nov 13, 2023 at 13:24:22 IST
+xrun
+	-access +rwc
+	-f compile_list.f
+		-INCDIR $tb_dir
+		-INCDIR $proj_dir
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/packages/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/interfaces/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/agents/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/adapter/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/RAL/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/coverages/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/env/scoreboards/
+		-INCDIR $tb_dir/uvme/MEM_CNTRL/uvme/top/tests/sequences/
+		/tools/cadence_march2021/XCELIUM2009/tools.lnx86/methodology/UVM/CDNS-1.1d/sv/src/uvm_pkg.sv
+		/RTL/MEM_Controller/parity_calculator_wr.sv
+		/RTL/MEM_Controller/data_encoding.sv
+		/RTL/MEM_Controller/data_decoding.sv
+		/RTL/MEM_Controller/parity_calculator_rd.sv
+		/RTL/MEM_Controller/err_det_corr.sv
+		/RTL/MEM_Controller/ECC_encoding_top.sv
+		/RTL/MEM_Controller/ECC_decoding_top.sv
+		/RTL/MEM_Controller/rggen_files/rggen_rtl_macros.vh
+		/RTL/MEM_Controller/rggen_files/rggen_adapter_common.v
+		/RTL/MEM_Controller/rggen_files/rggen_register_common.v
+		/RTL/MEM_Controller/rggen_files/rggen_address_decoder.v
+		/RTL/MEM_Controller/rggen_files/rggen_axi4lite_skid_buffer.v
+		/RTL/MEM_Controller/rggen_files/rggen_mux.v
+		/RTL/MEM_Controller/rggen_files/rggen_apb_adapter.v
+		/RTL/MEM_Controller/rggen_files/rggen_apb_bridge.v
+		/RTL/MEM_Controller/rggen_files/rggen_axi4lite_adapter.v
+		/RTL/MEM_Controller/rggen_files/rggen_axi4lite_bridge.v
+		/RTL/MEM_Controller/rggen_files/rggen_bit_field.v
+		/RTL/MEM_Controller/rggen_files/rggen_bit_field_w01trg.v
+		/RTL/MEM_Controller/rggen_files/rggen_default_register.v
+		/RTL/MEM_Controller/rggen_files/rggen_external_register.v
+		/RTL/MEM_Controller/rggen_files/rggen_indirect_register.v
+		/RTL/MEM_Controller/rggen_files/rggen_or_reducer.v
+		/RTL/MEM_Controller/rggen_files/rggen_wishbone_adapter.v
+		/RTL/MEM_Controller/rggen_files/rggen_wishbone_bridge.v
+		/RTL/MEM_Controller/MC_CSR_reg.sv
+		/RTL/MEM_Controller/Memory_Controller_ECC.sv
+		/RTL/MEM_Controller/single_port_ram.sv
+		/RTL/MEM_Controller/Zilla_mem_ctrl_Top.sv
+		/uvme/MEM_CNTRL/uvme/top/mem_cntrl_define_lib.sv
+		/uvme/MEM_CNTRL/uvme/top/interfaces/mem_cntrl_interface_tb.sv
+		/uvme/MEM_CNTRL/uvme/top/packages/mem_cntrl_pkg.sv
+		/uvme/MEM_CNTRL/uvme/top/mem_cntrl_tb_top.sv
+	+UVM_TESTNAME=mem_test
+	-uvmhome CDNS-1.1d
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/parity_calculator_wr.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/data_encoding.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/data_decoding.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/parity_calculator_rd.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/err_det_corr.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/ECC_encoding_top.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/ECC_decoding_top.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_rtl_macros.vh.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_adapter_common.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_register_common.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_address_decoder.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_axi4lite_skid_buffer.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_mux.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_apb_adapter.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_apb_bridge.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_axi4lite_adapter.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_axi4lite_bridge.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_bit_field.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_bit_field_w01trg.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_default_register.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_external_register.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_indirect_register.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_or_reducer.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_wishbone_adapter.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/rggen_files/rggen_wishbone_bridge.v.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/MC_CSR_reg.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/Memory_Controller_ECC.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/single_port_ram.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /RTL/MEM_Controller/Zilla_mem_ctrl_Top.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /uvme/MEM_CNTRL/uvme/top/mem_cntrl_define_lib.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /uvme/MEM_CNTRL/uvme/top/interfaces/mem_cntrl_interface_tb.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /uvme/MEM_CNTRL/uvme/top/packages/mem_cntrl_pkg.sv.
+xrun: *E,FILEMIS: Cannot find the provided file /uvme/MEM_CNTRL/uvme/top/mem_cntrl_tb_top.sv.
+TOOL:	xrun(64)	20.09-s009: Exiting on Nov 13, 2023 at 13:24:23 IST  (total: 00:00:01)
