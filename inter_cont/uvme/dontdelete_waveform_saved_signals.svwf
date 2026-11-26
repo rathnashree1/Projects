@@ -1,0 +1,133 @@
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+array unset createdGroup
+array set createdGroup {}
+#
+# Groups
+#
+if {[catch {group get -using [list R-Type]}]} {
+set createdGroup([list R-Type]) 1
+catch {group new -name R-Type -overlay 0}
+}
+if {[catch {group get -using [list I-Type]}]} {
+set createdGroup([list I-Type]) 1
+catch {group new -name I-Type -overlay 0}
+}
+if {[info exists createdGroup([list R-Type])]} {
+group using R-Type
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {test_top.DUT.instr_decode.opcode[6:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.rd[4:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.func3[2:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.rs1[4:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.rs2[4:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.func7[6:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.imm_r[63:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.imm_val[63:0]}]} ]
+}
+
+if {[info exists createdGroup([list I-Type])]} {
+group using I-Type
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {test_top.DUT.instr_decode.opcode[6:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.rd[4:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.func3[2:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.rs1[4:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.imm_r[63:0]}]} ] \
+    [subst  {[format {test_top.DUT.instr_decode.imm_val[63:0]}]} ]
+}
+
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.risc_clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.risc_rst}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.alu_inst.pc[19:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.zpc_top_inst.z_instruction_i[31:0]}]}
+	} ]]
+waveform format $id -radix %x
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.zpc_top_inst.z_instruction_o[31:0]}]}
+	} ]]
+
+set groupId0 [waveform add -groups R-Type]
+waveform hierarchy collapse $groupId0
+
+
+set groupId0 [waveform add -groups I-Type]
+waveform hierarchy collapse $groupId0
+
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.reg_file_inst.dp_ram_inst.regfile[31:0]}]}
+	} ]]
+waveform hierarchy collapse $id
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_data_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_max_addr_w[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_addr[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_data_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_addr[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_addr_o[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_data[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_data_i[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_read_en_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_addr[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_addr_o[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_data[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_data_o[63:0]}]}
+	} ]]
+waveform format $id -radix %x
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {test_top.DUT.data_mem_write_en_o}]}
+	} ]]
+
+waveform xview limits 10579814.329ns 10579896.418ns

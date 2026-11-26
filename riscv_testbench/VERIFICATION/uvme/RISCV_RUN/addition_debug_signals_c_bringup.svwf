@@ -1,0 +1,172 @@
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+array unset createdGroup
+array set createdGroup {}
+#
+# Groups
+#
+if {[catch {group get -using [list Write]}]} {
+set createdGroup([list Write]) 1
+catch {group new -name Write -overlay 0}
+}
+if {[catch {group get -using [list Read]}]} {
+set createdGroup([list Read]) 1
+catch {group new -name Read -overlay 0}
+}
+if {[catch {group get -using [list Exceptions]}]} {
+set createdGroup([list Exceptions]) 1
+catch {group new -name Exceptions -overlay 0}
+}
+if {[info exists createdGroup([list Write])]} {
+group using Write
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {riscv_top_tb.DUT.data_mem_write_en_o}]} ] \
+    [subst  {[format {riscv_top_tb.DUT.data_mem_write_addr_o[31:0]}]} ] \
+    [subst  {[format {riscv_top_tb.DUT.data_mem_write_data_o[31:0]}]} ]
+}
+
+if {[info exists createdGroup([list Read])]} {
+group using Read
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {riscv_top_tb.DUT.data_mem_read_en_o}]} ] \
+    [subst  {[format {riscv_top_tb.DUT.data_mem_read_addr_o[31:0]}]} ]
+}
+
+if {[info exists createdGroup([list Exceptions])]} {
+group using Exceptions
+group set -overlay 0
+group set -comment {}
+group clear 0 end
+group insert \
+    [subst  {[format {riscv_top_tb.DUT.exception_valid_w}]} ] \
+    [subst  {[format {riscv_top_tb.DUT.exception_id_write_valid_w}]} ] \
+    [subst  {[format {riscv_top_tb.DUT.exception_id_w[7:0]}]} ]
+}
+
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.risc_clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.risc_rst}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.pc[19:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.z_im_read_data_i[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.zpc_top_inst.z_instruction_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.alu_inst.opcode_r[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.func3[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.instr_decode.func7[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.instr_decode.rs1[4:0]}]}
+	} ]]
+waveform format $id -radix %d
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.instr_decode.rs2[4:0]}]}
+	} ]]
+waveform format $id -radix %d
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.instr_decode.rd[4:0]}]}
+	} ]]
+waveform format $id -radix %d
+
+set groupId0 [waveform add -groups Read]
+
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.data_mem_read_data_i[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.addr_gen_inst.ld_valid_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.addr_gen_inst.sd_valid_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.addr_gen_inst.stall_pipeline}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.stall_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.de_ld_sd_addr_w[31:0]}]}
+	} ]]
+
+set groupId0 [waveform add -groups Write]
+
+
+set groupId0 [waveform add -groups Exceptions]
+set gpGlist0 [waveform hierarchy contents $groupId0]
+set gpID0 [lindex $gpGlist0 0]
+foreach {name attrs} [subst  {
+    {[format {riscv_top_tb.DUT.exception_valid_w}]} {}
+    {[format {riscv_top_tb.DUT.exception_id_write_valid_w}]} {}
+    {[format {riscv_top_tb.DUT.exception_id_w[7:0]}]} {-radix %d}
+}] childcmds {
+    {}
+    {}
+    {}
+} {
+    set expected [ join [waveform signals -format path $gpID0] ]
+    if {[string equal $name $expected] || $name == "cdivider"} {
+        if {$attrs != ""} {
+            eval waveform format $gpID0 $attrs
+        }
+        if { $childcmds != ""} {
+            eval $childcmds
+        }
+    }
+    set gpGlist0 [lrange $gpGlist0 1 end]
+    set gpID0 [lindex $gpGlist0 0]
+}
+
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.forward_a[1:0]}]}
+	} ]]
+waveform format $id -bgcolor #999999
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.forward_b[1:0]}]}
+	} ]]
+waveform format $id -bgcolor #999999
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.alu_out[31:0]}]}
+	} ]]
+waveform format $id -bgcolor #999999
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.reg_write_data[31:0]}]}
+	} ]]
+waveform format $id -bgcolor #999999
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.reg_write_data_1[31:0]}]}
+	} ]]
+waveform format $id -bgcolor #999999
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.reg_file_inst.dp_ram_inst.regfile[31:0]}]}
+	} ]]
+waveform hierarchy expand $id
+
+waveform xview limits 2000931.7ns 2001030ns

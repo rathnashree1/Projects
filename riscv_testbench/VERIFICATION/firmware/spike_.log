@@ -1,0 +1,39 @@
+   make variables:
+   MAKE                 = make
+   MAKE_DIR             = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware
+   MAKE_PATH            = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware
+   MAKEFILE_LIST        =  Makefile
+   XLEN                 = 32
+   RISCV_TOOLCHAIN      = /opt/triscv
+   RISCV_BSP_PATH       = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp
+   RISCV_PROGRAMS_PATH  = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/programs
+   TEST                 = hello_world
+   SPIKE_EXE_PATH       = /opt/triscv/bin
+   PK_EXE_PATH          = /opt/triscv/riscv32-unknown-elf/bin
+   SPIKE_ARGS           = --isa=RV32IM
+   RISCV                = /opt/triscv
+   RISCV_TOOL_PREFIX    = /opt/triscv/bin/riscv32-unknown-elf-
+   RISCV_GCC            = /opt/triscv/bin/riscv32-unknown-elf-gcc
+   RISCV_LD             = /opt/triscv/bin/riscv32-unknown-elf-ld
+   RISCV_READELF        = /opt/triscv/bin/riscv32-unknown-elf-readelf
+   RISCV_OBJDUMP        = /opt/triscv/bin/riscv32-unknown-elf-objdump
+   ARCH                 = -march=rv32im
+   ABI                  = -mabi=ilp32
+   LNK_SCRIPT           = zilla_linker.ld
+   OUT_ELF_NAME         = hello_world.elf
+   OUT_MAP_NAME         = hello_world.map
+   TEST_CFLAG           = -march=rv32im -mabi=ilp32 -Wall -O0 -static -pedantic -nostdlib -DSPIKE_RUN -Daes_256 -I/home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/include
+   LDFLAG               = -nostartfiles -T/home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp/zilla_linker.ld -Wl,-Map=/home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/programs/hello_world/hello_world.map
+   BSP_CFLAG            = -march=rv32im -mabi=ilp32 -Wall -O0 -g -static -pedantic -nostdlib -DSPIKE_RUN 
+   BSP_OBJ_DIR          = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp
+   BSP_SRC              = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp/zilla_startup.c 
+   BSP_OBJ              = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp/zilla_startup.o 
+   ISA_CFLAG            = -march=rv32im -mabi=ilp32 -Wall -O0 -g -static -pedantic -nostdlib -DSPIKE_RUN
+   ISA_OBJ_DIR          = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib
+   ISA_SRC              = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib/add_acc.S  /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib/multi_acc.S
+   ISA_OBJ              = /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib/add_acc.o  /home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib/multi_acc.o
+   LIBNAME_BSP          = libbsp-lib.a
+   LIBNAME_ISA          = libisa-lib.a
+   LIBFLAG              = -L/home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/bsp -lbsp-lib -L/home/sgeuser36/WORK_PS_Mohan/Git_Scrap/SAI_address_debug/Address_calculations_Issue/C_latest_28_08_Integ_PC_Decode_ldst_ZillaGen0clean_Verif/VERIFICATION/firmware/sdk/lib -lisa-lib
+   CUST_TOOL            = 1
+   BIN_DATA_OFFSET      = 262144 

@@ -1,0 +1,76 @@
+Task -Assignment
+    Makefile - Document
+        RISCV 
+            ARCH
+            ABI
+        GCC
+            MACROS/Defines
+            CFLAGS
+        IMPERAS
+        SPIKE
+
+Activiy :
+    Memory Map:
+
+        Assume a simplified memory map with named memory ranges:
+
+    Config Data: Addresses 58000 to 58100
+    Sensor Data: Addresses 58200 to 58300
+    Control Flags: Addresses 58400 to 58500
+    Output Data: Addresses 58600 to 58700
+    Exception Zone: Addresses 90000 to 90100
+
+Tasks:
+
+    Define Structures and Data Initialization:
+
+    Define structures for each memory range in the memory map, with the specified fields.
+    Initialize the following data directly in your C code:
+
+Config Data:
+
+    deviceID with value 1234
+    voltageThreshold with value 5.7
+
+Sensor Data:
+
+    sensorID with value 9876
+    sensorValue with value 102.45
+
+Control Flags:
+
+    flagName with value "ENABLE"
+    flagValue with value 1
+
+Output Data:
+
+    outputID with value 5678
+    outputData with value 42.8
+
+Memory Copy:
+
+Implement a function that copies data from one structure's field to another structure's field.
+Copy the value of sensorValue from the Sensor Data structure to outputData in the Output Data structure.
+
+Preprocessor Directives for Exception Handling:
+
+Use a preprocessor directive (e.g., #ifdef) to control the inclusion of exception generation code.
+In the exception generation section, try to access memory addresses within the Exception Zone.
+If the directive is enabled, handle the exception by printing an error message. If it's disabled, exclude this section from compilation.
+
+Demonstration:
+
+Display the initialized data in the fields of the structures.
+Show the data copy operation between the specified fields of different structures.
+Run the program with both the exception handling enabled and disabled to showcase the difference.
+
+Note:
+The program should use structures to allocate memory, perform data initialization and copying, demonstrate controlled exception handling using preprocessor directives, and provide clear output to showcase its functionality.
+
+Coding should include comments to explain the purpose and functionality of each code segment.
+The provided memory map is for learning purposes and doesn't reflect actual hardware addresses.
+Focus on proper structure usage, memory copying, and the effective application of preprocessor directives.
+
+
+
+    

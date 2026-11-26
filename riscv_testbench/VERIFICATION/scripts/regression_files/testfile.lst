@@ -1,0 +1,9 @@
+riscv_r_type_inst --uvm_test
+riscv_i_type_inst --uvm_test
+riscv_i_type_inst --uvm_test
+riscv_s_type_inst --uvm_test
+riscv_sb_type_inst --uvm_test
+riscv_sb_type_inst --uvm_test
+riscv_u_type_inst --uvm_test
+riscv_uj_type_inst --uvm_test
+riscv_uj_type_inst --uvm_test

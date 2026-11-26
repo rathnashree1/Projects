@@ -1,0 +1,45 @@
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+array unset createdGroup
+array set createdGroup {}
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.risc_clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.pc[19:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.data_mem_write_addr_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.data_mem_write_data_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.data_mem_read_addr_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.data_mem_read_data_i[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.mem_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.risc_rst}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.mem_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {riscv_top_tb.DUT.reg_file_inst.dp_ram_inst.regfile[31:0]}]}
+	} ]]
+
+waveform xview limits 6729.399ns 6839.391ns

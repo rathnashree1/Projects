@@ -1,0 +1,7 @@
+TEST NAME,TEST TYPE,PRIORITY,NO. OF TIMES
+riscv_r_type_inst,UVM,10,1
+riscv_i_type_inst,UVM,9,2
+riscv_s_type_inst,UVM,6,1
+riscv_sb_type_inst,UVM,5,2
+riscv_u_type_inst,UVM,4,1
+riscv_uj_type_inst,UVM,2,2
